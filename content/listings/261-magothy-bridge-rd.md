@@ -1,7 +1,7 @@
 ---
-active: true
+active: false
 mlsId: ""
-status: "Active"
+status: "Sold"
 streetAddress: "261 Magothy Bridge Rd"
 cityStateZip: "Pasadena, MD 21122"
 listPrice: "$470,000"

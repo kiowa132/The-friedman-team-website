@@ -1,8 +1,8 @@
 [
   {
     "slug": "261-magothy-bridge-rd",
-    "active": true,
-    "status": "Active",
+    "active": false,
+    "status": "Sold",
     "streetAddress": "261 Magothy Bridge Rd",
     "cityStateZip": "Pasadena, MD 21122",
     "listPrice": "$470,000",
