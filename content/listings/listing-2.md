@@ -1,7 +1,7 @@
 ---
 active: true
 mlsId: ""
-status: "Active"
+status: "Pending"
 streetAddress: "7721 Wilson Ave"
 cityStateZip: "Parkville, MD 21234"
 listPrice: "$299,900"

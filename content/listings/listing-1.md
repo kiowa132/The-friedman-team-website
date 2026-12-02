@@ -1,7 +1,7 @@
 ---
 active: false
 mlsId: MDWC2023688
-status: "Pending"
+status: "Sold"
 streetAddress: "315 Park Ave"
 cityStateZip: "Salisbury, MD 21801"
 listPrice: "$199,999"
