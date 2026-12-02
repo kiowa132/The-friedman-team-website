@@ -26,7 +26,7 @@ export interface PastTransaction {
 export const PAST_TRANSACTIONS: PastTransaction[] = [
   {
     address: '261 Magothy Bridge Rd',
-    city: 'Pasadena',
+    city: 'Pasadena, MD 21122',
     county: 'Anne Arundel County',
     priceDisplay: '$470,000',
     soldDate: 'November 2026',
