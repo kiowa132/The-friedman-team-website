@@ -5,7 +5,8 @@ category: Market Reports
 publishDate: "2026-11-30"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-november-23-29-2026-hero.jpg
 carouselImages: []
-youtubeVideoId: ""
+youtubeVideoId: "nMKOXEaSeXo"
+youtubeIsShort: true
 ---
 Devon called at 7:40 on Black Friday morning from a rest stop on the Delaware turnpike, and he skipped hello. "Be honest with me, Kyle. Is anyone even listing this week? Aaliyah and I drove up from Raleigh for the day, and I think we wasted the trip." His new job at Aberdeen Proving Ground starts in January.
 
