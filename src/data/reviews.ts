@@ -30,6 +30,12 @@ export interface StaticReview {
 
 export const GOOGLE_REVIEWS: StaticReview[] = [
   {
+    authorName: 'Blaine Welker',
+    rating: 5,
+    text: "I am so extremely happy with Kyle and his team. They were fantastic from beginning to end. He was always available for a quick call, he was supportive, personable, strategic thinking, encouraging and knowledgeable. He has a solution for every challenge we encountered. Kyle was aggressive at showing my house, when a contractor was needed to address a few touch ups the home inspection found, he had a guy. As a result, we had over 16 showings in 3 weeks, with 2 offers and under contract in under a month. Do yourself a favor when you are making one of the biggest financial decisions of your life, have Kyle work for you. He is who you want as the team working for you.",
+    relativeTime: 'December 2026',
+  },
+  {
     authorName: 'Jess P.',
     rating: 5,
     text: "Working with Kyle was such a great experience. He made the whole buying/selling process so much easier than I expected. He was always quick to respond, kept me updated every step of the way, and was happy to answer all of my questions.\n\nKyle really knows the Maryland real estate market, and his knowledge gave me a lot of confidence throughout the process. I never felt pressured, and he always took the time to explain my options and make sure I was comfortable with every decision.\n\nIf you're looking to buy or sell a home, I definitely recommend Kyle. He's easy to work with, communicates well, and genuinely cares about helping his clients. I'd happily work with him again and wouldn't hesitate to recommend him to family and friends.",
@@ -86,7 +92,7 @@ export const GOOGLE_REVIEWS: StaticReview[] = [
 ];
 
 export const GOOGLE_OVERALL_RATING: number = 5.0;
-export const GOOGLE_TOTAL_REVIEW_COUNT: number = 9;
+export const GOOGLE_TOTAL_REVIEW_COUNT: number = 14; // per the Google Business Profile, 12/1/2026
 
 // Confirmed real link to Kyle's actual Google Maps listing.
 export const GOOGLE_MAPS_URL =
