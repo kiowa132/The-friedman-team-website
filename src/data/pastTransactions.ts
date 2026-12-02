@@ -36,4 +36,16 @@ export const PAST_TRANSACTIONS: PastTransaction[] = [
     baths: 2.5,
     sqft: 2320,
   },
+  {
+    address: '315 Park Ave',
+    city: 'Salisbury, MD 21801',
+    county: 'Wicomico County',
+    priceDisplay: '$188,000',
+    soldDate: 'October 2026',
+    role: 'Listing Agent',
+    image: '/images/transactions/315-park-ave-salisbury-md.jpg',
+    beds: 6,
+    baths: 3,
+    sqft: 3080,
+  },
 ];
