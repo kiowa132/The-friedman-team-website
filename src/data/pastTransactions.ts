@@ -23,4 +23,17 @@ export interface PastTransaction {
   sqft?: number;
 }
 
-export const PAST_TRANSACTIONS: PastTransaction[] = [];
+export const PAST_TRANSACTIONS: PastTransaction[] = [
+  {
+    address: '261 Magothy Bridge Rd',
+    city: 'Pasadena',
+    county: 'Anne Arundel County',
+    priceDisplay: '$470,000',
+    soldDate: 'November 2026',
+    role: 'Listing Agent',
+    image: '/images/listings/261-magothy-bridge-rd/1-print-Magothy-Bridge-Rd-S2909-001.png',
+    beds: 5,
+    baths: 2.5,
+    sqft: 2320,
+  },
+];
