@@ -84,7 +84,19 @@ const GENERIC_DEFAULT_IMAGE = `${SITE_URL}/favicon-192.png`;
 // instead of the full SPA shell, which is harmless. Googlebot is included
 // too: Google can render JS, but serving it accurate meta directly is still
 // a small, free assist rather than relying on client-side rendering.
-const CRAWLER_UA = /facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|WhatsApp|TelegramBot|Discordbot|Pinterest|redditbot|Applebot|Googlebot|bingbot|DuckDuckBot|SkypeUriPreview|vkShare|W3C_Validator|Iframely|Embedly|quora|Yahoo! Slurp/i;
+//
+// 12/3/2026: search engines (Googlebot, bingbot, DuckDuckBot, Applebot,
+// Yahoo) were REMOVED from this list. They were being served the meta-only
+// document below, whose <body> is empty and has no app script, so Google
+// indexed every page on the site as blank. Search engines run JavaScript,
+// so they now get the real app like a visitor does.
+const CRAWLER_UA = /facebookexternalhit|Facebot|Twitterbot|LinkedInBot|Slackbot|WhatsApp|TelegramBot|Discordbot|Pinterest|redditbot|SkypeUriPreview|vkShare|W3C_Validator|Iframely|Embedly|quora/i;
+
+// AI crawlers and AI assistants fetching a page (ChatGPT, Perplexity,
+// Claude, Meta AI, Amazon, Mistral, DuckDuckGo's assistant). They do NOT run
+// JavaScript, so the app shell is empty to them. They get the meta document
+// plus real body text: the full plain-text guide where one exists.
+const AI_UA = /GPTBot|OAI-SearchBot|ChatGPT-User|PerplexityBot|Perplexity-User|ClaudeBot|Claude-User|Claude-SearchBot|anthropic-ai|CCBot|Amazonbot|meta-externalagent|meta-externalfetcher|MistralAI-User|DuckAssistBot|cohere-ai|YouBot/i;
 
 function truncate(text: string, maxLength: number): string {
   if (text.length <= maxLength) return text;
@@ -102,7 +114,41 @@ function escapeHtml(value: string): string {
     .replace(/'/g, '&#39;');
 }
 
-function metaHtml(opts: { title: string; description: string; image: string; url: string }): string {
+// Plain HTML body for a guide's text version (same content as
+// src/components/GuideArticleText.tsx), plus its FAQPage structured data.
+function guideBodyHtml(guide: (typeof HANDBOOK_GUIDES)[number], url: string): string {
+  const a = guide.article;
+  const e = escapeHtml;
+  if (!a) return `<main><h1>${e(guide.title)}</h1><p>${e(guide.description)}</p></main>`;
+  const parts: string[] = [];
+  parts.push(`<h1>${e(guide.title)}</h1>`);
+  parts.push(`<p>By <a href="${SITE_URL}/about">Kyle Friedman</a>, REALTOR, The Friedman Team at eXp Realty. Updated ${e(a.updated)}.</p>`);
+  parts.push(`<p><strong>The short answer:</strong> ${e(a.answer)}</p>`);
+  for (const s of a.sections) {
+    parts.push(`<h2>${e(s.heading)}</h2>`);
+    for (const p of s.paragraphs || []) parts.push(`<p>${e(p)}</p>`);
+    if (s.table) {
+      parts.push(`<table><thead><tr>${s.table.head.map((h) => `<th>${e(h)}</th>`).join('')}</tr></thead><tbody>${s.table.rows
+        .map((r) => `<tr>${r.map((c) => `<td>${e(c)}</td>`).join('')}</tr>`)
+        .join('')}</tbody></table>`);
+    }
+    if (s.bullets) parts.push(`<ul>${s.bullets.map((b) => `<li>${e(b)}</li>`).join('')}</ul>`);
+    if (s.note) parts.push(`<p><em>${e(s.note)}</em></p>`);
+    if (s.kylesTake) parts.push(`<p><strong>Kyle's take:</strong> ${e(s.kylesTake)}</p>`);
+  }
+  parts.push('<h2>Frequently asked questions</h2>');
+  for (const f of a.faq) parts.push(`<h3>${e(f.q)}</h3><p>${e(f.a)}</p>`);
+  parts.push(`<p><em>Sources: ${e(a.sources)}</em></p>`);
+  parts.push(`<p>Questions? Kyle Friedman, The Friedman Team at eXp Realty, 443-789-3101, kyle@friedmanreteam.com. <a href="${url}">${e(guide.title)}</a></p>`);
+  const faqLd = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: a.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  };
+  return `<main><article>${parts.join('\n')}</article></main>\n<script type="application/ld+json">${JSON.stringify(faqLd).replace(/</g, '\\u003c')}</script>`;
+}
+
+function metaHtml(opts: { title: string; description: string; image: string; url: string; bodyHtml?: string }): string {
   const { title, description, image, url } = opts;
   const t = escapeHtml(title);
   const d = escapeHtml(description);
@@ -125,16 +171,19 @@ function metaHtml(opts: { title: string; description: string; image: string; url
 <meta name="twitter:description" content="${d}">
 <meta name="twitter:image" content="${image}">
 </head>
-<body></body>
+<body>${opts.bodyHtml || `<main><h1>${t}</h1><p>${d}</p></main>`}</body>
 </html>`;
 }
 
 export default function middleware(request: Request): Response | undefined {
   const userAgent = request.headers.get('user-agent') || '';
-  if (!CRAWLER_UA.test(userAgent)) {
-    // Not a known crawler - let the request through untouched.
+  const isAi = AI_UA.test(userAgent);
+  if (!isAi && !CRAWLER_UA.test(userAgent)) {
+    // Not a known social or AI crawler (visitors and search engines) - let
+    // the request through untouched to the real app.
     return undefined;
   }
+  let bodyHtml: string | undefined;
 
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/+$/, '') || '/';
@@ -176,6 +225,7 @@ export default function middleware(request: Request): Response | undefined {
       title = `${guide.title} | The Friedman Team`;
       description = guide.description;
       image = guide.coverImage.startsWith('http') ? guide.coverImage : `${SITE_URL}${guide.coverImage}`;
+      if (isAi) bodyHtml = guideBodyHtml(guide, `${SITE_URL}${path}`);
     }
   } else if (path.startsWith('/network/members/')) {
     const slug = path.slice('/network/members/'.length);
@@ -354,7 +404,7 @@ export default function middleware(request: Request): Response | undefined {
   // produced a canonical tag pointing right back at that exact variant,
   // which is what caused Search Console's "Duplicate without user-selected
   // canonical" and "Google chose a different canonical than user" issues.
-  return new Response(metaHtml({ title, description, image, url: `${SITE_URL}${path}` }), {
+  return new Response(metaHtml({ title, description, image, url: `${SITE_URL}${path}`, bodyHtml }), {
     status: 200,
     headers: { 'content-type': 'text/html; charset=utf-8' },
   });

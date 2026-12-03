@@ -8,6 +8,40 @@ export interface HandbookPage {
   label: string; // shown in the table of contents
 }
 
+// The plain-text version of a guide, shown under the designed flipbook.
+// The flipbook pages are images, which Google and AI tools (ChatGPT,
+// Perplexity, Gemini) cannot read; this text is what they read, index and
+// quote. Keep it the same facts as the designed pages.
+export interface GuideTable {
+  head: string[];
+  rows: string[][];
+}
+
+export interface GuideSection {
+  heading: string;
+  paragraphs?: string[];
+  bullets?: string[];
+  table?: GuideTable;
+  note?: string;
+  kylesTake?: string;
+}
+
+export interface GuideFaq {
+  q: string;
+  a: string;
+}
+
+export interface GuideArticle {
+  // 2 to 3 sentences that answer the guide's main question directly.
+  answer: string;
+  sections: GuideSection[];
+  faq: GuideFaq[];
+  sources: string;
+  updated: string; // e.g. "October 2026"
+  datePublished: string; // ISO, e.g. "2026-09-21"
+  dateModified: string; // ISO
+}
+
 export interface HandbookGuide {
   slug: string;
   title: string;
@@ -22,4 +56,5 @@ export interface HandbookGuide {
   pdfUrl: string;
   pages: HandbookPage[];
   whatsInside: string[];
+  article?: GuideArticle;
 }

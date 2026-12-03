@@ -2,6 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { getHandbookGuide } from '../data/guides';
 import { HandbookLandingPage } from '../components/HandbookLandingPage';
+import { GuideArticleText } from '../components/GuideArticleText';
 import { usePageMeta } from '../lib/usePageMeta';
 
 export const GuideDetailPage: React.FC = () => {
@@ -28,5 +29,10 @@ export const GuideDetailPage: React.FC = () => {
     );
   }
 
-  return <HandbookLandingPage guide={guide} />;
+  return (
+    <>
+      <HandbookLandingPage guide={guide} />
+      <GuideArticleText guide={guide} />
+    </>
+  );
 };

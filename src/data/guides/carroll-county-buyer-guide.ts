@@ -1,4 +1,5 @@
 import { HandbookGuide } from '../../types/handbook';
+import { carrollCountyArticle } from './articles/carroll-county-article';
 
 // The Carroll County Town-by-Town Buyer's Guide (October 2026 Edition), the
 // first of a monthly county series that goes with the AM card QR code.
@@ -7,6 +8,7 @@ import { HandbookGuide } from '../../types/handbook';
 // of Assessments and Taxation 2025-2026 rate sheet.
 export const carrollCountyBuyerGuide: HandbookGuide = {
   slug: 'carroll-county-town-by-town-buyers-guide',
+  article: carrollCountyArticle,
   title: 'The Carroll County Town by Town Buyer’s Guide',
   subtitle: 'Which Carroll County town fits your budget, your commute, and your life?',
   edition: 'October 2026 Edition',
