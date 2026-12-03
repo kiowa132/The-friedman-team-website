@@ -61,6 +61,22 @@ function getTownSlugs() {
   return [...new Set(slugs)];
 }
 
+// The designed guides (src/data/guides/*.ts, the HANDBOOK_GUIDES library).
+// Added 12/3/2026: before this the sitemap only read content/guides markdown,
+// so none of the real guides were listed.
+function getHandbookGuideSlugs() {
+  const dir = path.join(ROOT, 'src/data/guides');
+  if (!fs.existsSync(dir)) return [];
+  const slugs = [];
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    if (!entry.isFile() || !entry.name.endsWith('.ts') || entry.name === 'index.ts') continue;
+    const src = fs.readFileSync(path.join(dir, entry.name), 'utf-8');
+    const m = src.match(/slug:\s*'([a-z0-9-]+)'/);
+    if (m) slugs.push(m[1]);
+  }
+  return slugs;
+}
+
 function getMentorTransactionSlugs() {
   const src = fs.readFileSync(path.join(ROOT, 'src/data/mentorTransactions.ts'), 'utf-8');
   return [...src.matchAll(/slug:\s*'([a-z0-9-]+)'/g)].map((m) => m[1]);
