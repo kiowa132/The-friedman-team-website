@@ -63,6 +63,8 @@
 
 import { TOWNS } from './src/data/towns';
 import blogManifest from './src/data/blogManifest.json';
+// Full article HTML per post for AI crawlers (scripts/generate-blog-bodies.mjs).
+import blogBodies from './src/data/blogBodies.json';
 import listingsManifest from './src/data/listingsManifest.json';
 import { HANDBOOK_GUIDES } from './src/data/guides';
 import { NETWORK_MEMBERS, isPlaceholder } from './src/data/network';
@@ -223,6 +225,20 @@ export default function middleware(request: Request): Response | undefined {
       title = `${post.title} | The Friedman Team`;
       description = post.metaDescription || DEFAULT_DESCRIPTION;
       image = post.heroImage.startsWith('http') ? post.heroImage : `${SITE_URL}${post.heroImage}`;
+      const body = (blogBodies as Record<string, string>)[slug];
+      if (isAi && body) {
+        const ld = {
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: post.title,
+          description: post.metaDescription,
+          image,
+          url: `${SITE_URL}${path}`,
+          author: { '@type': 'Person', name: 'Kyle Friedman', url: `${SITE_URL}/about`, jobTitle: 'REALTOR' },
+          publisher: { '@type': 'Organization', name: 'The Friedman Team by Kyle Friedman', url: SITE_URL },
+        };
+        bodyHtml = `<main><article><h1>${escapeHtml(post.title)}</h1><p>By <a href="${SITE_URL}/about">Kyle Friedman</a>, REALTOR, The Friedman Team at eXp Realty. Questions: 443-789-3101, kyle@friedmanreteam.com.</p>\n${body}</article></main>\n<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>`;
+      }
     }
     // Unknown slug falls through to site defaults rather than a broken preview.
   } else if (path.startsWith('/guides/')) {
