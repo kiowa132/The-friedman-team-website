@@ -124,7 +124,11 @@ function guideBodyHtml(guide: (typeof HANDBOOK_GUIDES)[number], url: string): st
   parts.push(`<h1>${e(guide.title)}</h1>`);
   parts.push(`<p>By <a href="${SITE_URL}/about">Kyle Friedman</a>, REALTOR, The Friedman Team at eXp Realty. Updated ${e(a.updated)}.</p>`);
   parts.push(`<p><strong>The short answer:</strong> ${e(a.answer)}</p>`);
-  for (const s of a.sections) {
+  // Only the free part goes to AI tools (Kyle 12/3: the full guide stays
+  // behind the lead form). Locked sections are listed by name with the link.
+  const free = Math.max(0, a.freeSections ?? 1);
+  const locked = a.sections.slice(free);
+  for (const s of a.sections.slice(0, free)) {
     parts.push(`<h2>${e(s.heading)}</h2>`);
     for (const p of s.paragraphs || []) parts.push(`<p>${e(p)}</p>`);
     if (s.table) {
@@ -135,6 +139,9 @@ function guideBodyHtml(guide: (typeof HANDBOOK_GUIDES)[number], url: string): st
     if (s.bullets) parts.push(`<ul>${s.bullets.map((b) => `<li>${e(b)}</li>`).join('')}</ul>`);
     if (s.note) parts.push(`<p><em>${e(s.note)}</em></p>`);
     if (s.kylesTake) parts.push(`<p><strong>Kyle's take:</strong> ${e(s.kylesTake)}</p>`);
+  }
+  if (locked.length) {
+    parts.push(`<h2>Inside the full guide</h2><p>The complete guide (free, unlock at <a href="${url}">${e(url)}</a>) also covers: ${locked.map((s) => e(s.heading)).join('; ')}.</p>`);
   }
   parts.push('<h2>Frequently asked questions</h2>');
   for (const f of a.faq) parts.push(`<h3>${e(f.q)}</h3><p>${e(f.a)}</p>`);

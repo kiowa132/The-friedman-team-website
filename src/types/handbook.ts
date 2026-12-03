@@ -35,6 +35,10 @@ export interface GuideArticle {
   // 2 to 3 sentences that answer the guide's main question directly.
   answer: string;
   sections: GuideSection[];
+  // How many sections (from the top) anyone can read. The rest stay locked
+  // behind the same lead form as the flipbook. Default 1. The answer and
+  // the FAQ are always free (they are what Google and AI tools quote).
+  freeSections?: number;
   faq: GuideFaq[];
   sources: string;
   updated: string; // e.g. "October 2026"
