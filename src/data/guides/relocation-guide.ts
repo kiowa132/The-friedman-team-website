@@ -1,4 +1,5 @@
 import { HandbookGuide } from '../../types/handbook';
+import { relocationArticle } from './articles/relocation-article';
 
 // The Relocation Survival Guide. Source files were named/organized like a
 // copy of the Seller's Guide project (stale filenames left over from
@@ -10,6 +11,7 @@ import { HandbookGuide } from '../../types/handbook';
 // Guide's own content, which remains a separate, unrelated guide.
 export const relocationGuide: HandbookGuide = {
   slug: 'relocation-survival-guide',
+  article: relocationArticle,
   title: 'The Relocation Survival Guide',
   subtitle: 'A Practical Guide to Moving, Selling, Buying, and Starting Fresh in Maryland.',
   edition: '2026 Edition',
