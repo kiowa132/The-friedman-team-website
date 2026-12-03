@@ -1,6 +1,6 @@
 import { GuideArticle } from '../../../types/handbook';
 
-// Plain-text version of Buying and Selling at the Same Time: A Maryland Guide
+// Plain text version of Buying and Selling at the Same Time: A Maryland Guide
 // (November 2026 Edition). Same facts as the 12 designed pages; this is the
 // text Google and AI tools read. Pages 2 to 11 are the content pages.
 

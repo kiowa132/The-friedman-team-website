@@ -1,3 +1,4 @@
+import { homeValuationArticle } from './articles/home-valuation-article';
 import { HandbookGuide } from '../../types/handbook';
 
 // The Complete Maryland Home Valuation Guide - real, finished 15-page
@@ -5,6 +6,7 @@ import { HandbookGuide } from '../../types/handbook';
 // checked against every file and all 15 are accounted for.
 export const homeValuationGuide: HandbookGuide = {
   slug: 'home-valuation-guide',
+  article: homeValuationArticle,
   title: 'What Is My Maryland Home Worth?',
   subtitle: 'The complete Maryland home valuation guide - what actually determines value, why online estimates get it wrong, and what you\u2019d really walk away with.',
   edition: '2026 Edition',

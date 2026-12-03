@@ -1,3 +1,4 @@
+import { buyAndSellArticle } from './articles/buy-and-sell-article';
 import { HandbookGuide } from '../../types/handbook';
 
 // Buying and Selling at the Same Time, A Maryland Guide (November 2026 Edition).
@@ -6,6 +7,7 @@ import { HandbookGuide } from '../../types/handbook';
 // and selling together; reusable for every owner who asks.
 export const buyAndSellAtTheSameTimeGuide: HandbookGuide = {
   slug: 'buying-and-selling-at-the-same-time-maryland-guide',
+  article: buyAndSellArticle,
   title: 'Buying and Selling at the Same Time: A Maryland Guide',
   subtitle: 'Five ways to move to your next home without paying for two.',
   edition: 'November 2026 Edition',

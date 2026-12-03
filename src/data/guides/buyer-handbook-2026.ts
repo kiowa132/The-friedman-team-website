@@ -1,4 +1,5 @@
 import { HandbookGuide } from '../../types/handbook';
+import { buyerHandbookArticle } from './articles/buyer-handbook-article';
 
 // The 2026 Maryland Home Buyer's Handbook - built from Kyle's own real,
 // finished document (10 professionally designed pages, real content, real
@@ -11,6 +12,7 @@ import { HandbookGuide } from '../../types/handbook';
 
 export const buyerHandbook: HandbookGuide = {
   slug: 'buyer-handbook-2026',
+  article: buyerHandbookArticle,
   title: "The First-Time Homebuyer's Guide",
   subtitle: 'Everything you need to know before buying your first home.',
   edition: '2026 Edition',

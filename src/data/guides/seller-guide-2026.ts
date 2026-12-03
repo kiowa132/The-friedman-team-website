@@ -1,3 +1,4 @@
+import { sellerGuideArticle } from './articles/seller-guide-article';
 import { HandbookGuide } from '../../types/handbook';
 
 // The 2026 Home Seller's Guide - rebuilt from Kyle's newer, complete
@@ -8,6 +9,7 @@ import { HandbookGuide } from '../../types/handbook';
 // missing.
 export const sellerGuide: HandbookGuide = {
   slug: 'seller-guide-2026',
+  article: sellerGuideArticle,
   title: "The 2026 Home Seller's Guide",
   subtitle: 'Prepare. Price. Sell with Confidence.',
   edition: '2026 Edition',
