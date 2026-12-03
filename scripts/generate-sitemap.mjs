@@ -152,8 +152,9 @@ function generate() {
     );
   }
 
-  for (const slug of getMarkdownSlugs('content/guides')) {
-    entries.push(urlEntry({ loc: `${SITE_URL}/guides/${slug}`, lastmod: today, changefreq: 'monthly', priority: '0.6' }));
+  const guideSlugs = [...new Set([...getHandbookGuideSlugs(), ...getMarkdownSlugs('content/guides')])];
+  for (const slug of guideSlugs) {
+    entries.push(urlEntry({ loc: `${SITE_URL}/guides/${slug}`, lastmod: today, changefreq: 'monthly', priority: '0.8' }));
   }
 
   // Hand-curated "sign listing" pages (content/listings/*.md). The
