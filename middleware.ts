@@ -215,6 +215,19 @@ export default function middleware(request: Request): Response | undefined {
         ? truncate(town.content.overview, 200)
         : `Homes for sale, local demographics, walkability, and schools in ${town.name}, MD.`;
       image = town.image.startsWith('http') ? town.image : `${SITE_URL}${town.image}`;
+      if (isAi) {
+        const e = escapeHtml;
+        const c = town.content;
+        bodyHtml = `<main><article><h1>Living in ${e(town.name)}, MD (${e(town.county)}): real estate and neighborhood guide</h1>`
+          + (c
+            ? `<h2>About ${e(town.name)}</h2><p>${e(c.overview)}</p>`
+              + `<h2>Restaurants and shopping</h2><p>${e(c.restaurantsRetail)}</p>`
+              + `<h2>Things to do in ${e(town.name)}</h2><ul>${c.thingsToDo.map((t) => `<li>${e(t)}</li>`).join('')}</ul>`
+              + `<h2>Getting around</h2><p>${e(c.transportation)}</p>`
+              + (c.schoolsResourceUrl ? `<h2>Schools</h2><p>Official school information: <a href="${e(c.schoolsResourceUrl)}">${e(c.schoolsResourceLabel || 'school district')}</a>.</p>` : '')
+            : `<p>${e(description)}</p>`)
+          + `<p>Buying or selling in ${e(town.name)}? Kyle Friedman, REALTOR, The Friedman Team at eXp Realty, 443-789-3101, kyle@friedmanreteam.com.</p></article></main>`;
+      }
     }
     // If the slug doesn't match a real town, fall through to site defaults
     // rather than a broken/empty preview.
