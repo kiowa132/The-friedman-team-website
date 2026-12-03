@@ -160,7 +160,12 @@ export const GuideArticleText: React.FC<{ guide: HandbookGuide }> = ({ guide }) 
                 <Lock className="w-6 h-6 text-[#C9A96A]" />
                 <p className="font-serif text-2xl font-bold text-[#0D2226] mt-2">Unlock the full guide</p>
                 <p className="text-sm text-[#1C2B2E]/70 mt-1 max-w-md">
-                  Every section: {lockedSections.map((s) => s.heading).join(', ')}.
+                  {lockedSections.length} more {lockedSections.length === 1 ? 'section' : 'sections'}, including{' '}
+                  {lockedSections
+                    .slice(0, 3)
+                    .map((s) => s.heading.replace(/[?.]$/, ''))
+                    .join('; ')}
+                  .
                 </p>
                 <button
                   type="button"
