@@ -20,7 +20,7 @@ export const buyerHandbookArticle: GuideArticle = {
         'Cash reserves: lenders want to see 1 to 3 months of mortgage payments in savings after closing.',
       ],
       kylesTake:
-        'Ask about the Maryland Mortgage Program (MMP). Eligible first time buyers can receive up to $6,000 or 5 percent of the loan as a 0 percent interest, deferred second loan for down payment assistance. Ask your agent about qualifying.',
+        'Ask about the Maryland Mortgage Program (MMP). Eligible first time buyers can get down payment assistance, often as a 0 percent interest, deferred second loan. Amounts and rules change, so confirm the current programs with an MMP approved lender. Ask us and we will connect you.',
     },
     {
       heading: 'What credit score do you need to buy a house in Maryland?',
@@ -96,7 +96,7 @@ export const buyerHandbookArticle: GuideArticle = {
       bullets: [
         'Fiduciary duty to you: a buyer\'s agent is legally obligated to represent your best interests, not the seller\'s.',
         'The seller already has representation: the listing agent\'s goal is to get the seller top dollar. You deserve someone on your side.',
-        'Typically free to you: in most transactions the seller pays both agents\' commissions, so you get expert help at no cost.',
+        'How your agent is paid is agreed up front: you sign a written buyer agreement before touring homes, and in many sales the seller agrees to cover your agent\'s fee. We walk you through it before you sign.',
       ],
       paragraphs: [
         'Kyle Friedman of The Friedman Team at eXp Realty is a neighborhood expert, problem solver and your dedicated REALTOR from search to closing in Maryland.',
@@ -125,7 +125,7 @@ export const buyerHandbookArticle: GuideArticle = {
       bullets: [
         'Radon test: radon is common in Maryland basements. Always add a radon test (about $150). It is inexpensive protection against a serious health risk.',
         'Termite or WDI inspection: wood destroying insect inspections are standard in Maryland and often required by lenders.',
-        'Well and septic inspection: required in northern Harford and Cecil County. It confirms a clean water supply and a fully functioning waste system.',
+        'Well and septic inspection: for any home on a private well or septic system. It checks the water supply and the waste system.',
       ],
     },
     {
@@ -166,7 +166,7 @@ export const buyerHandbookArticle: GuideArticle = {
     },
     {
       q: 'What is the Maryland Mortgage Program down payment assistance?',
-      a: 'Through the Maryland Mortgage Program (MMP), eligible first time buyers can receive up to $6,000 or 5 percent of the loan as a 0 percent interest, deferred second loan for down payment assistance. Ask your agent whether you qualify.',
+      a: 'The Maryland Mortgage Program (MMP) offers down payment assistance to eligible first time buyers, often as a 0 percent interest, deferred second loan that is repaid when you sell or refinance. Amounts and income limits change, so check current terms with an MMP approved lender.',
     },
     {
       q: 'What credit score do I need to buy a house in Maryland?',
