@@ -14,7 +14,20 @@ export interface VideoEntry {
   sourceSlug: string;
 }
 
-export const VIDEOS: VideoEntry[] = BLOG_POSTS.flatMap((post) => {
+// Standalone Shorts that are not tied to a blog post (Friday reels).
+// Add the newest at the top; sourceSlug '' means no "read the article" link.
+const STANDALONE_SHORTS: VideoEntry[] = [
+  {
+    title: 'When Clients Say I Reply Fast | Maryland Realtor Life',
+    description: "Off the clock is a strong word. If you text me, I answer. Thinking about moving in 2027? Call or text Kyle Friedman at 443-789-3101.",
+    youtubeId: 'NX4cRDme2UE',
+    isShort: true,
+    publishDate: '2026-12-04',
+    sourceSlug: '',
+  },
+];
+
+const POST_VIDEOS: VideoEntry[] = BLOG_POSTS.flatMap((post) => {
   const entries: VideoEntry[] = [];
   if (post.youtubeVideoId) {
     entries.push({
@@ -37,4 +50,6 @@ export const VIDEOS: VideoEntry[] = BLOG_POSTS.flatMap((post) => {
     });
   }
   return entries;
-}).sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime());
+});
+
+export const VIDEOS: VideoEntry[] = [...STANDALONE_SHORTS, ...POST_VIDEOS].sort((a, b) => new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime());
