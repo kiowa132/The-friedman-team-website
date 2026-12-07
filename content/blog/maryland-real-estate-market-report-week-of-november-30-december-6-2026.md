@@ -5,7 +5,7 @@ category: Market Reports
 publishDate: "2026-12-07"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-november-30-december-6-2026-hero.jpg
 carouselImages: []
-youtubeVideoId: ""
+youtubeVideoId: "rBjI7o218ZM"
 ---
 Marian slid the open house sign-in sheet across the kitchen island on Tuesday morning. Four names, and two of them were neighbors. "Walt wants to cut the price forty thousand today," she said. "Everybody else is cutting. Do we?"
 
