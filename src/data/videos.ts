@@ -18,6 +18,14 @@ export interface VideoEntry {
 // Add the newest at the top; sourceSlug '' means no "read the article" link.
 const STANDALONE_SHORTS: VideoEntry[] = [
   {
+    title: 'Maryland Sellers: I Know a Guy | Home Inspection Repairs',
+    description: "The inspection came back with a list, so we called my guy and kept it moving. 16 showings, 2 offers, under contract in under a month in Pasadena, Anne Arundel County, Maryland. Thinking about selling in 2027? Call or text Kyle Friedman at 443-789-3101.",
+    youtubeId: 'XEEkPazztd4',
+    isShort: true,
+    publishDate: '2026-12-08',
+    sourceSlug: '',
+  },
+  {
     title: 'When Clients Say I Reply Fast | Maryland Realtor Life',
     description: "Off the clock is a strong word. If you text me, I answer. Thinking about moving in 2027? Call or text Kyle Friedman at 443-789-3101.",
     youtubeId: 'NX4cRDme2UE',
