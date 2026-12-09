@@ -4,6 +4,7 @@ metaDescription: "Three years of Maryland sales: winter home prices barely move,
 category: Buy a Home
 publishDate: "2026-12-09"
 heroImage: /images/uploads/buying-a-house-in-winter-maryland-hero.jpg
+carouselImages: []
 ---
 Many Maryland buyers pause their search between Thanksgiving and spring. Three years of Bright MLS sales suggest that can be a mistake: winter prices barely move, but buyer competition drops.
 
