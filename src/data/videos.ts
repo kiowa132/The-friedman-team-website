@@ -18,6 +18,14 @@ export interface VideoEntry {
 // Add the newest at the top; sourceSlug '' means no "read the article" link.
 const STANDALONE_SHORTS: VideoEntry[] = [
   {
+    title: 'Client: How Many Days Are You Available? | Maryland Realtor',
+    description: "Weekends, weeknights, holidays. I pick up. Buying or selling in Carroll County, Maryland? Call or text Kyle Friedman at 443-789-3101 any day of the week.",
+    youtubeId: 'Ko-p7PTe7Rg',
+    isShort: true,
+    publishDate: '2026-12-11',
+    sourceSlug: '',
+  },
+  {
     title: 'Maryland Sellers: I Know a Guy | Home Inspection Repairs',
     description: "The inspection came back with a list, so we called my guy and kept it moving. 16 showings, 2 offers, under contract in under a month in Pasadena, Anne Arundel County, Maryland. Thinking about selling in 2027? Call or text Kyle Friedman at 443-789-3101.",
     youtubeId: 'XEEkPazztd4',
