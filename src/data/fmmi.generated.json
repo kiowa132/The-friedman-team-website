@@ -500,5 +500,104 @@
         "note": ""
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "score": 43,
+    "label": "Balanced Market, Holiday Lull",
+    "signal": "Pausing",
+    "sourceSlug": "maryland-real-estate-market-report-week-of-november-23-29-2026",
+    "subScores": [
+      {
+        "name": "Demand",
+        "score": 38,
+        "previousScore": 46,
+        "note": ""
+      },
+      {
+        "name": "Seller Strength",
+        "score": 52,
+        "previousScore": 60,
+        "note": ""
+      },
+      {
+        "name": "Market Speed",
+        "score": 44,
+        "previousScore": 50,
+        "note": ""
+      },
+      {
+        "name": "Rate Environment",
+        "score": 37,
+        "previousScore": 32,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "score": 43,
+    "label": "Balanced Market, Supply Back",
+    "signal": "Lopsided",
+    "sourceSlug": "maryland-real-estate-market-report-week-of-november-30-december-6-2026",
+    "subScores": [
+      {
+        "name": "Demand",
+        "score": 45,
+        "previousScore": 38,
+        "note": ""
+      },
+      {
+        "name": "Seller Strength",
+        "score": 50,
+        "previousScore": 52,
+        "note": ""
+      },
+      {
+        "name": "Market Speed",
+        "score": 40,
+        "previousScore": 44,
+        "note": ""
+      },
+      {
+        "name": "Rate Environment",
+        "score": 37,
+        "previousScore": 37,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "score": 44,
+    "label": "Balanced Market, Gap Narrowing",
+    "signal": "Narrowing",
+    "sourceSlug": "maryland-real-estate-market-report-week-of-december-7-13-2026",
+    "subScores": [
+      {
+        "name": "Demand",
+        "score": 48,
+        "previousScore": 45,
+        "note": ""
+      },
+      {
+        "name": "Seller Strength",
+        "score": 53,
+        "previousScore": 50,
+        "note": ""
+      },
+      {
+        "name": "Market Speed",
+        "score": 38,
+        "previousScore": 40,
+        "note": ""
+      },
+      {
+        "name": "Rate Environment",
+        "score": 36,
+        "previousScore": 37,
+        "note": ""
+      }
+    ]
   }
 ]
