@@ -5,7 +5,7 @@ category: Market Reports
 publishDate: "2026-12-14"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-december-7-13-2026-hero.jpg
 carouselImages: []
-youtubeVideoId: ""
+youtubeVideoId: "GTSUW-3qifo"
 ---
 The text came in at 9:12 on Friday night: a photo of a front door in Westminster with a wreath on it, and three words from Lena. "They said yes."
 
