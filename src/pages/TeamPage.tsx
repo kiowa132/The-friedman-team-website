@@ -1,5 +1,5 @@
 import React from 'react';
-import { ClipboardCheck, Home, Phone } from 'lucide-react';
+import { Phone } from 'lucide-react';
 import { usePageMeta } from '../lib/usePageMeta';
 
 interface TeamPageProps {
@@ -17,21 +17,27 @@ const RoleList: React.FC<{ items: string[] }> = ({ items }) => (
   </ul>
 );
 
-const RoleCard: React.FC<{ icon: React.ReactNode; title: string; tagline: string; items: string[] }> = ({ icon, title, tagline, items }) => (
-  <div className="bg-white border border-[#C9A96A]/40 shadow-md p-8 sm:p-10 space-y-5">
-    <div className="w-14 h-14 rounded-full bg-[#0D2226] text-[#C9A96A] flex items-center justify-center">{icon}</div>
-    <div className="space-y-1">
-      <h2 className="font-serif text-2xl font-bold text-[#0D2226]">{title}</h2>
-      <p className="text-xs font-bold uppercase tracking-widest text-[#0F5C63]">{tagline}</p>
+const MemberCard: React.FC<{ photo: string; name: string; role: string; tagline: string; items: string[] }> = ({ photo, name, role, tagline, items }) => (
+  <div className="bg-white border border-[#C9A96A]/40 shadow-md">
+    <div className="aspect-square overflow-hidden">
+      <img src={photo} alt={`${name}, ${role}`} className="w-full h-full object-cover" loading="lazy" />
     </div>
-    <RoleList items={items} />
+    <div className="p-8 sm:p-10 space-y-5">
+      <div className="space-y-2">
+        <p className="text-xs font-bold uppercase tracking-widest text-[#0F5C63]">{role}</p>
+        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#0D2226]">{name}</h2>
+        <div className="w-14 h-0.5 bg-[#C9A96A]" />
+      </div>
+      <p className="text-sm sm:text-base text-[#1C2B2E]/80 leading-relaxed">{tagline}</p>
+      <RoleList items={items} />
+    </div>
   </div>
 );
 
 export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
   usePageMeta(
     'Meet the Team | The Friedman Team',
-    'Meet Kyle Friedman and see how The Friedman Team handles pricing, home prep and every contract deadline, from first walkthrough to settlement.'
+    'Meet Kyle Friedman, Debra and Alison Pierre: your listing agent, home prep advisor and transaction coordinator at The Friedman Team.'
   );
 
   return (
@@ -70,16 +76,12 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
           </div>
         </div>
 
-        {/*
-          These two are roles, not named people, so they use icons. Do not add
-          stock or AI faces here. When a real person fills a role and agrees to
-          be shown, add that person's own photo and name.
-        */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          <RoleCard
-            icon={<Home className="w-7 h-7" strokeWidth={1.5} />}
-            title="Home Prep Advice"
-            tagline="Gets the house ready"
+          <MemberCard
+            photo="/images/team/debra.jpg"
+            name="Debra"
+            role="Home Prep Advisor"
+            tagline="Gets your house ready for the market."
             items={[
               'A room by room prep plan',
               'Fix it, refresh it or leave it: the calls that pay back',
@@ -87,10 +89,11 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
               'Trusted vendors lined up',
             ]}
           />
-          <RoleCard
-            icon={<ClipboardCheck className="w-7 h-7" strokeWidth={1.5} />}
-            title="Transaction Coordination"
-            tagline="Gets you to settlement"
+          <MemberCard
+            photo="/images/team/alison.jpg"
+            name="Alison Pierre"
+            role="Transaction Coordinator"
+            tagline="Gets you from contract to settlement."
             items={[
               'Every contract deadline tracked',
               'Inspection, appraisal and loan kept on track',

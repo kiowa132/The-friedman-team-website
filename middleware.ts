@@ -306,7 +306,7 @@ export default function middleware(request: Request): Response | undefined {
     image = DEFAULT_IMAGE;
   } else if (path === '/team') {
     title = 'Meet the Team | The Friedman Team';
-    description = 'Meet Kyle Friedman and see how The Friedman Team handles pricing, home prep and every contract deadline, from first walkthrough to settlement.';
+    description = 'Meet Kyle Friedman, Debra and Alison Pierre: your listing agent, home prep advisor and transaction coordinator at The Friedman Team.';
     image = DEFAULT_IMAGE;
   } else if (path === '/sell/marketing-strategy') {
     title = 'What Actually Happens When You List | The Friedman Team';
