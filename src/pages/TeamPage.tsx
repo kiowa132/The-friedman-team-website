@@ -1,15 +1,37 @@
 import React from 'react';
-import { Phone } from 'lucide-react';
+import { ClipboardCheck, Home, Phone } from 'lucide-react';
 import { usePageMeta } from '../lib/usePageMeta';
 
 interface TeamPageProps {
   onOpenConsultation: () => void;
 }
 
+const RoleList: React.FC<{ items: string[] }> = ({ items }) => (
+  <ul className="space-y-2.5">
+    {items.map((item) => (
+      <li key={item} className="flex gap-3 text-sm sm:text-base text-[#1C2B2E]/85 leading-relaxed">
+        <span aria-hidden="true" className="mt-2.5 w-1.5 h-1.5 shrink-0 rounded-full bg-[#C9A96A]" />
+        <span>{item}</span>
+      </li>
+    ))}
+  </ul>
+);
+
+const RoleCard: React.FC<{ icon: React.ReactNode; title: string; tagline: string; items: string[] }> = ({ icon, title, tagline, items }) => (
+  <div className="bg-white border border-[#C9A96A]/40 shadow-md p-8 sm:p-10 space-y-5">
+    <div className="w-14 h-14 rounded-full bg-[#0D2226] text-[#C9A96A] flex items-center justify-center">{icon}</div>
+    <div className="space-y-1">
+      <h2 className="font-serif text-2xl font-bold text-[#0D2226]">{title}</h2>
+      <p className="text-xs font-bold uppercase tracking-widest text-[#0F5C63]">{tagline}</p>
+    </div>
+    <RoleList items={items} />
+  </div>
+);
+
 export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
   usePageMeta(
     'Meet the Team | The Friedman Team',
-    'Your Listing Agent, Home Prep Advisor, and Transaction Coordinator: the full team behind every Friedman Team sale.'
+    'Meet Kyle Friedman and see how The Friedman Team handles pricing, home prep and every contract deadline, from first walkthrough to settlement.'
   );
 
   return (
@@ -21,56 +43,61 @@ export const TeamPage: React.FC<TeamPageProps> = ({ onOpenConsultation }) => {
         </p>
       </div>
 
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 space-y-14">
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-8">
 
-        <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-start">
-          <div className="sm:col-span-3">
-            <div className="aspect-square rounded-full overflow-hidden border-2 border-[#C9A96A] shadow-md">
-              <img src="/images/kyle-portrait.jpg" alt="Kyle Friedman" className="w-full h-full object-cover" />
-            </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 bg-white border border-[#C9A96A]/40 shadow-md">
+          <div className="aspect-[4/5] overflow-hidden">
+            <img
+              src="/images/kyle-portrait.jpg"
+              alt="Kyle Friedman, listing agent with The Friedman Team"
+              className="w-full h-full object-cover object-top"
+            />
           </div>
-          <div className="sm:col-span-9 space-y-2">
-            <h2 className="font-serif text-2xl font-bold text-[#0D2226]">Listing Agent</h2>
-            <p className="text-sm text-[#1C2B2E]/80 leading-relaxed">
-              Your Listing Agent leads the team, ensuring success throughout the entire process. This includes collaboration with the rest of the team and providing advice and guidance at each step. Your Listing Agent negotiates every point of the contract on your behalf.
+          <div className="p-8 sm:p-12 flex flex-col justify-center space-y-5">
+            <div className="space-y-2">
+              <p className="text-xs font-bold uppercase tracking-widest text-[#0F5C63]">Your Listing Agent</p>
+              <h2 className="font-serif text-3xl sm:text-4xl font-bold text-[#0D2226]">Kyle Friedman</h2>
+              <div className="w-14 h-0.5 bg-[#C9A96A]" />
+            </div>
+            <p className="text-sm sm:text-base text-[#1C2B2E]/80 leading-relaxed">
+              Kyle leads your sale from the first walkthrough to the settlement table, and he is your one point of contact the whole way.
             </p>
-            <p className="text-xs font-bold text-[#0F5C63]">Kyle Friedman, The Friedman Team</p>
+            <RoleList items={[
+              'Prices your home and builds the plan',
+              'Runs the launch and every showing',
+              'Negotiates every offer for you',
+            ]} />
           </div>
         </div>
 
         {/*
-          Home Prep Advisor and Transaction Coordinator below use a generic
-          placeholder icon, not a fabricated photo - Kyle Friedman doesn't currently
-          have named people filling these specific roles. If he brings on a
-          stager, contractor, or transaction coordinator he works with
-          regularly, swap in their real photo and name here.
+          These two are roles, not named people, so they use icons. Do not add
+          stock or AI faces here. When a real person fills a role and agrees to
+          be shown, add that person's own photo and name.
         */}
-        <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-start">
-          <div className="sm:col-span-3">
-            <div className="aspect-square rounded-full bg-[#0D2226]/5 border-2 border-[#C9A96A]/30 flex items-center justify-center">
-              <span className="font-serif text-3xl text-[#C9A96A]/50">?</span>
-            </div>
-          </div>
-          <div className="sm:col-span-9 space-y-2">
-            <h2 className="font-serif text-2xl font-bold text-[#0D2226]">Home Prep Advisor</h2>
-            <p className="text-sm text-[#1C2B2E]/80 leading-relaxed">
-              Your Home Prep Advisor makes recommendations for preparing your home for the market. An initial impression is a lasting one, and your Home Prep Advisor helps your home show its best to create a genuine emotional response from buyers.
-            </p>
-          </div>
-        </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-12 gap-6 items-start">
-          <div className="sm:col-span-3">
-            <div className="aspect-square rounded-full bg-[#0D2226]/5 border-2 border-[#C9A96A]/30 flex items-center justify-center">
-              <span className="font-serif text-3xl text-[#C9A96A]/50">?</span>
-            </div>
-          </div>
-          <div className="sm:col-span-9 space-y-2">
-            <h2 className="font-serif text-2xl font-bold text-[#0D2226]">Transaction Coordinator</h2>
-            <p className="text-sm text-[#1C2B2E]/80 leading-relaxed">
-              A real estate contract contains dozens of pages of legal guidelines. Your Transaction Coordinator makes sure every party complies with every obligation, on time, from the beginning of the process through closing.
-            </p>
-          </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <RoleCard
+            icon={<Home className="w-7 h-7" strokeWidth={1.5} />}
+            title="Home Prep Advice"
+            tagline="Gets the house ready"
+            items={[
+              'A room by room prep plan',
+              'Fix it, refresh it or leave it: the calls that pay back',
+              'Staging and curb appeal',
+              'Trusted vendors lined up',
+            ]}
+          />
+          <RoleCard
+            icon={<ClipboardCheck className="w-7 h-7" strokeWidth={1.5} />}
+            title="Transaction Coordination"
+            tagline="Gets you to settlement"
+            items={[
+              'Every contract deadline tracked',
+              'Inspection, appraisal and loan kept on track',
+              'Coordination with the title company',
+              'Updates until the keys change hands',
+            ]}
+          />
         </div>
 
       </div>
