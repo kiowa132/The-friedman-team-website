@@ -18,6 +18,14 @@ export interface VideoEntry {
 // Add the newest at the top; sourceSlug '' means no "read the article" link.
 const STANDALONE_SHORTS: VideoEntry[] = [
   {
+    title: 'Waiting to Hear If Your Buyers Offer Got Accepted | Maryland Realtor',
+    description: "The longest hours of my life. Refresh. Refresh. Refresh. Writing offers that win in Carroll County, Maryland. Thinking about buying? Call or text Kyle Friedman at 443-789-3101.",
+    youtubeId: 'iNYTgmdFcug',
+    isShort: true,
+    publishDate: '2026-12-18',
+    sourceSlug: '',
+  },
+  {
     title: 'Client: How Many Days Are You Available? | Maryland Realtor',
     description: "Weekends, weeknights, holidays. I pick up. Buying or selling in Carroll County, Maryland? Call or text Kyle Friedman at 443-789-3101 any day of the week.",
     youtubeId: 'Ko-p7PTe7Rg',
