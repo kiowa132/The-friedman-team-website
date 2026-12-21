@@ -5,7 +5,8 @@ category: Market Reports
 publishDate: "2026-12-21"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-december-14-20-2026-hero.jpg
 carouselImages: []
-youtubeVideoId: ""
+youtubeVideoId: "9_DH6s3dXbM"
+youtubeIsShort: true
 ---
 Greg was holding his phone up in the driveway of a Bel Air colonial on Tuesday afternoon, the listing alert still glowing. "It came down again," he said. "Tasha and I want this one. But if we offer under asking the week before Christmas, won't they just laugh at us?"
 
