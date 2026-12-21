@@ -599,5 +599,38 @@
         "note": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "score": 43,
+    "label": "Quiet Market, Buyers Hold the Edge",
+    "signal": "Idling",
+    "sourceSlug": "maryland-real-estate-market-report-week-of-december-14-20-2026",
+    "subScores": [
+      {
+        "name": "Demand",
+        "score": 43,
+        "previousScore": 48,
+        "note": ""
+      },
+      {
+        "name": "Seller Strength",
+        "score": 53,
+        "previousScore": 53,
+        "note": ""
+      },
+      {
+        "name": "Market Speed",
+        "score": 36,
+        "previousScore": 38,
+        "note": ""
+      },
+      {
+        "name": "Rate Environment",
+        "score": 40,
+        "previousScore": 36,
+        "note": ""
+      }
+    ]
   }
 ]
