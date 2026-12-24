@@ -90,9 +90,9 @@ A major reason Maryland's closing costs run higher than many states: buyers pay 
 
 That's a real, comparison-shifting difference. Choosing between similarly priced homes in Baltimore County versus Carroll County can mean a full percentage point of difference in transfer and recordation taxes alone.
 
-**First-time buyer exemption:** First-time Maryland homebuyers are exempt from the state's 0.5% transfer tax on the first $500,000 of purchase price, which can save up to $2,500.
+**First time buyer break:** If you have never owned a Maryland home that was your main home, and you will live in this one, the state transfer tax drops from 0.5% to 0.25%, and the seller pays all of it. Every buyer on the deed has to qualify, except a cosigner on the loan who won't live there.
 
-Who pays which portion - buyer or seller - isn't fixed by law. It's negotiated in the contract and varies by local custom county to county. Don't assume; confirm what's typical for your specific county and get it in writing in your offer.
+**Who pays:** Buyer and seller split these taxes evenly unless the contract says otherwise. For a first time Maryland buyer, the seller also pays the county taxes unless the contract says otherwise. Don't assume; get it in writing in your offer.
 
 ## 6. Prepaid Costs (Escrow at Closing)
 
@@ -132,4 +132,4 @@ Among Carroll, Baltimore, Howard, and Frederick Counties, Carroll County has the
 
 **Are Maryland closing costs paid by the buyer or the seller?**
 
-It depends on the contract and local custom, and varies by county. Transfer and recordation taxes, in particular, are negotiable between buyer and seller - confirm what's typical in your specific county with your agent before writing an offer.
+Both pay some. Transfer and recordation taxes are split evenly unless the contract says otherwise. For a first time Maryland buyer who will live in the home, the seller pays all of the state transfer tax, and the county taxes too unless the contract says otherwise. Get it in writing in your offer.
