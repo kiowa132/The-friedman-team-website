@@ -18,6 +18,14 @@ export interface VideoEntry {
 // Add the newest at the top; sourceSlug '' means no "read the article" link.
 const STANDALONE_SHORTS: VideoEntry[] = [
   {
+    title: 'You Wanted a House Wrapped Up by Christmas | Maryland Realtor',
+    description: "You said you wanted a house wrapped up by Christmas. Say less. Merry Christmas from The Friedman Team. If a new home in Carroll County, Maryland is on your 2027 list, call or text Kyle Friedman at 443-789-3101.",
+    youtubeId: 'n0yKSgEpCHw',
+    isShort: true,
+    publishDate: '2026-12-25',
+    sourceSlug: '',
+  },
+  {
     title: 'Waiting to Hear If Your Buyers Offer Got Accepted | Maryland Realtor',
     description: "The longest hours of my life. Refresh. Refresh. Refresh. Writing offers that win in Carroll County, Maryland. Thinking about buying? Call or text Kyle Friedman at 443-789-3101.",
     youtubeId: 'iNYTgmdFcug',
