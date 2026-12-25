@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { Building2, Phone, Menu, X, Heart, Calculator, ChevronRight, ChevronDown, Compass, ShieldCheck, Grid2x2, Facebook, Instagram, Linkedin, Star, Home, Youtube } from 'lucide-react';
 
 interface NavDropdownItem {
@@ -35,6 +35,10 @@ export const Navbar: React.FC<NavbarProps> = ({
   onSelectNeighborhood,
 }) => {
   const [isScrolled, setIsScrolled] = useState(false);
+  // Only pages that open on a dark full-width photo get the see-through header.
+  // On light pages it faded out behind the gold logo and gold text.
+  const { pathname } = useLocation();
+  const hasPhotoHero = pathname === '/' || pathname === '/luxury' || pathname.startsWith('/neighborhoods');
   // Two states, not one: fullMenuMounted controls whether the overlay
   // exists in the DOM at all, fullMenuVisible controls the actual
   // opacity/transform transition. Using just one boolean meant the overlay
@@ -232,17 +236,19 @@ export const Navbar: React.FC<NavbarProps> = ({
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
         isScrolled
           ? 'bg-[#0D2226]/95 backdrop-blur-md shadow-2xl py-3 border-b border-[#C9A96A]/30 text-[#F5F1E8]'
-          : 'bg-gradient-to-b from-[#0D2226]/90 via-[#0D2226]/60 to-transparent py-5 text-[#F5F1E8]'
+          : hasPhotoHero
+            ? 'bg-gradient-to-b from-[#0D2226]/90 via-[#0D2226]/60 to-transparent py-5 text-[#F5F1E8]'
+            : 'bg-[#0D2226] py-4 text-[#F5F1E8]'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-4">
 
           {/* Logo Branding */}
           <Link
             to="/"
             onClick={afterNav}
-            className="flex items-center gap-3 text-left group focus:outline-none"
+            className="flex items-center gap-3 text-left group focus:outline-none shrink-0"
             id="nav-logo-btn"
           >
             <img
@@ -254,16 +260,16 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div className="font-serif text-lg sm:text-xl font-bold tracking-wider text-[#FAF8F5] uppercase group-hover:text-[#C9A96A] transition-colors leading-tight">
                 Friedman
               </div>
-              <div className="hidden sm:flex text-[10px] sm:text-xs font-medium tracking-[0.25em] text-[#C9A96A] uppercase items-center gap-1.5">
+              <div className="hidden sm:flex text-[11px] font-medium tracking-[0.2em] text-[#C9A96A] uppercase items-center gap-1.5 whitespace-nowrap">
                 <span>The Friedman Team</span>
-                <span className="inline-block w-1 h-1 rounded-full bg-[#A8B2A1]"></span>
-                <span className="text-[#A8B2A1]/90">eXp Realty</span>
+                <span className="xl:hidden inline-block w-1 h-1 rounded-full bg-[#A8B2A1]"></span>
+                <span className="xl:hidden text-[#A8B2A1]/90">eXp Realty</span>
               </div>
             </div>
           </Link>
 
           {/* Desktop Navigation - grouped by buyer/seller intent */}
-          <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
+          <nav className="hidden xl:flex items-center justify-center 2xl:space-x-1">
             {navGroups.map((group) => {
               const isActive = activeGroupId === group.id;
               const hasDropdown = Boolean(group.items?.length);
@@ -276,7 +282,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   onMouseLeave={() => hasDropdown && handleDesktopLeave()}
                 >
                   {(() => {
-                    const cls = `px-3 py-2 text-xs xl:text-sm uppercase tracking-widest font-medium transition-all relative flex items-center gap-1 ${
+                    const cls = `px-2.5 2xl:px-3 py-2 text-xs min-[1700px]:text-[13px] uppercase tracking-wider font-medium text-center leading-snug transition-all relative flex items-center gap-1 ${
                       isActive ? 'text-[#C9A96A] font-semibold' : 'text-[#FAF8F5]/85 hover:text-[#C9A96A]'
                     }`;
                     const inner = (
@@ -327,7 +333,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Actions - simplified to match Canopy's minimal style: a
               favorites icon and the phone number displayed directly, no
               large button-styled CTAs cluttering the header. */}
-          <div className="hidden lg:flex items-center space-x-5">
+          <div className="hidden xl:flex items-center space-x-4 shrink-0">
             <Link
               to="/listings"
               onClick={afterNav}
@@ -346,7 +352,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <a
               href="tel:4437893101"
               id="nav-phone-link"
-              className="text-xs xl:text-sm font-semibold tracking-wide text-[#FAF8F5]/90 hover:text-[#C9A96A] transition-colors"
+              className="text-sm whitespace-nowrap font-semibold tracking-wide text-[#FAF8F5]/90 hover:text-[#C9A96A] transition-colors"
             >
               (443) 789-3101
             </a>
@@ -362,7 +368,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
 
           {/* Mobile Menu Toggle Button - opens the same full-screen overlay as desktop */}
-          <div className="lg:hidden flex items-center gap-2">
+          <div className="xl:hidden flex items-center gap-2 shrink-0">
             <button
               onClick={onOpenConsultation}
               className="px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#0D2226] bg-[#C9A96A] rounded-xs"

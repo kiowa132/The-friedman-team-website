@@ -130,7 +130,7 @@ Check Your Home's Value
 
 Kyle Friedman
 
-Friedman Real Estate Team | eXp Realty
+The Friedman Team | eXp Realty
 
 
 

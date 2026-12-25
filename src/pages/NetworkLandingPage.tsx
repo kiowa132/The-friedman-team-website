@@ -7,7 +7,7 @@ import { FieldValue } from '../components/FieldValue';
 
 export const NetworkLandingPage: React.FC = () => {
   usePageMeta(
-    'Maryland Professional Network | Friedman Real Estate Team',
+    'Maryland Professional Network | The Friedman Team',
     'A curated network of trusted Maryland professionals connecting, referring business, and helping one another grow.'
   );
 

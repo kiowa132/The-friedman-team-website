@@ -167,7 +167,7 @@ export const AffordabilityCalculatorPage: React.FC<AffordabilityCalculatorPagePr
                 parse={(raw) => Number(raw) || 0}
               />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <SliderInput
                   label="Rate (%)"

@@ -28,7 +28,7 @@ export const NeighborhoodsPage: React.FC<NeighborhoodsPageProps> = ({
         />
         <div className="absolute inset-0 bg-[#0D2226]/45" />
         <div className="relative z-10 px-4">
-          <h1 className="font-serif text-4xl sm:text-6xl font-light uppercase tracking-[0.2em] text-[#FAF8F5]">
+          <h1 className="font-serif text-3xl sm:text-6xl font-light uppercase tracking-[0.08em] sm:tracking-[0.2em] text-[#FAF8F5]">
             Neighborhoods
           </h1>
           <div className="flex items-center justify-center gap-3 mt-6">

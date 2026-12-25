@@ -123,7 +123,7 @@ export const MortgageCalculatorPage: React.FC<MortgageCalculatorPageProps> = ({ 
                 parse={(raw) => Number(raw) || 0}
               />
             </div>
-            <div className="grid grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <SliderInput
                   label={<>Rate (%) <InfoDot text="Your loan's annual interest rate, set by your lender." /></>}
