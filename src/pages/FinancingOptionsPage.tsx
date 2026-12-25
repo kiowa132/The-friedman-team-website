@@ -79,7 +79,7 @@ export const FinancingOptionsPage: React.FC<FinancingOptionsPageProps> = ({ onOp
 
         <div className="mt-12 bg-[#0D2226] text-[#FAF8F5] p-8 sm:p-10 text-center">
           <div className="flex items-center justify-center gap-2 mb-4">
-            <img src="/images/brand/friedman-f-mark.png" alt="" className="h-6 w-auto" />
+            <img src="/images/brand/friedman-f-gold.svg" alt="" className="h-6 w-auto" />
             <span className="text-xs uppercase tracking-widest text-[#A8B2A1] font-semibold">The Friedman Team</span>
           </div>
           <h2 className="font-serif text-2xl sm:text-3xl font-bold mb-3">See What You Could Qualify For</h2>

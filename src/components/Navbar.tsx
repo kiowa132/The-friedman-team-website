@@ -246,7 +246,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             id="nav-logo-btn"
           >
             <img
-              src="/images/brand/friedman-f-mark.png"
+              src="/images/brand/friedman-f-gold.svg"
               alt="The Friedman Team"
               className="h-11 w-auto drop-shadow-[0_4px_10px_rgba(0,0,0,0.35)] group-hover:drop-shadow-[0_4px_14px_rgba(201,169,106,0.45)] transition-all"
             />

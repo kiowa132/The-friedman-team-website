@@ -74,7 +74,7 @@ export const Footer: React.FC<FooterProps> = ({
           <div className="lg:col-span-2 space-y-4">
             <div className="flex items-center gap-3">
               <img
-                src="/images/brand/friedman-f-mark.png"
+                src="/images/brand/friedman-f-gold.svg"
                 alt="The Friedman Team"
                 className="h-12 w-auto drop-shadow-[0_4px_10px_rgba(0,0,0,0.4)]"
               />
