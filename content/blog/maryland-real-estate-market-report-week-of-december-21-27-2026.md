@@ -5,7 +5,8 @@ category: Market Reports
 publishDate: "2026-12-28"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-december-21-27-2026-hero.jpg
 carouselImages: []
-youtubeVideoId: ""
+youtubeVideoId: "ursmy5jPY0k"
+youtubeIsShort: true
 ---
 Leah had already made up her mind. The house was originally listed at $530,000. The sellers had come back at $510,000 with the $10,000 credit toward closing costs still in it, and she was ready to be done. "Let's just take it," she told Kyle on the phone. Ben was on the line too. "We love the house. I don't want to lose it over a few thousand dollars."
 
