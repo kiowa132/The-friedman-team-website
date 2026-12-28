@@ -1,6 +1,6 @@
 ---
 title: "Maryland Real Estate Market Report: Week of December 21 to 27, 2026"
-metaDescription: "Maryland contracts fell 43.1% to 190 the week of December 21 to 27, 2026, and price cuts still outnumbered them more than two to one. County-by-county Bright MLS data, the Friedman Market Momentum Index, and what it means for buyers and sellers."
+metaDescription: "Maryland pending homes fell 43.1% to 190 the week of December 21 to 27, 2026, and price cuts still outnumbered them more than two to one. County-by-county Bright MLS data, the Friedman Market Momentum Index, and what it means for buyers and sellers."
 category: Market Reports
 publishDate: "2026-12-28"
 heroImage: /images/uploads/maryland-real-estate-market-report-week-of-december-21-27-2026-hero.jpg
@@ -11,7 +11,7 @@ Leah had already made up her mind. The house was originally listed at $530,000. 
 
 "I get it," Kyle said. "And $510,000 is not a bad number. But before you say yes, let me tell you how many buyers are out there making offers right now."
 
-He read them the week. In all of Maryland, 190 homes went under contract. The week before, it was 334. "It's Christmas week," he said. "Everybody else is wrapping presents. These sellers have a real buyer in front of them, and they don't know when the next one is coming. That's you. You have the leverage."
+He read them the week. In all of Maryland, 481 homes went under contract. The week before, it was 834. "It's Christmas week," he said. "Everybody else is wrapping presents. These sellers have a real buyer in front of them, and they don't know when the next one is coming. That's you. You have the leverage."
 
 Ben was quiet for a second. "So what do we do?"
 
@@ -23,11 +23,11 @@ The next morning Kyle called. "They accepted," he said. "$505,000, and you keep 
 
 Leah laughed so loud the dog barked. They had been one phone call away from paying $5,000 more. Now they had a signed contract at $25,000 under the original list price, and the credit was still theirs.
 
-> Price cuts fell 54% and contracts fell 43%, the quietest week in the 16 we have tracked. Cuts still beat contracts more than two to one, so a buyer with a home in mind still has room to ask.
+> Price cuts fell 54% and pending homes fell 43%, the quietest week in the 16 we have tracked. There were still more than two price cuts for every pending home, so a buyer with a home in mind still has room to ask.
 
 ## Quick Answer: What the Maryland Housing Market Did This Week
 
-For the week of December 21 to 27, 2026, Maryland went quiet on both sides and buyers kept the edge. Pending contracts were 190, down 43.1% from 334. New listings were 559, down 45.9% from 1,034. Price reductions were 421, down 54.3% from 921, or 2.22 for every contract that went pending, against 2.76 last week. The median sold price was $430,000, up 2.4% from $420,000, and homes sold for a median 100.0% of their final list price and 97.6% of their original price. Closed sales were 539 on a Sunday first count, against last week's first count of 929. The median time from listing to signed contract for homes that closed was 40 days, against 38 last week. The Freddie Mac 30-year fixed mortgage rate rose to 7.21% from 7.15%. The Friedman Market Momentum Index reads 41 out of 100, down two points.
+For the week of December 21 to 27, 2026, Maryland went quiet on both sides and buyers kept the edge. Pending contracts were 190, down 43.1% from 334. New listings were 559, down 45.9% from 1,034. Price reductions were 421, down 54.3% from 921, or 2.22 for every home that went pending, against 2.76 last week. The median sold price was $430,000, up 2.4% from $420,000, and homes sold for a median 100.0% of their final list price and 97.6% of their original price. Closed sales were 539 on a Sunday first count, against last week's first count of 929. The median time from listing to signed contract for homes that closed was 40 days, against 38 last week. The Freddie Mac 30-year fixed mortgage rate rose to 7.21% from 7.15%. The Friedman Market Momentum Index reads 41 out of 100, down two points.
 
 ## Maryland Housing Market Snapshot: Week of December 21 to 27, 2026
 
@@ -63,7 +63,7 @@ For the week of December 21 to 27, 2026, Maryland went quiet on both sides and b
 </div>
 </div>
 
-All figures are drawn from Bright MLS data for residential sales across Maryland for the seven-day period of December 21 to 27, 2026. The mortgage rate is the Freddie Mac Primary Mortgage Market Survey 30-year fixed average released December 24, 2026. "Median Days to Contract" uses this report's own weekly Bright MLS pull (median cumulative days on market for closed sales). Homes Sold, New Listings, Pending Contracts and Price Reductions are each the sum of the 24 county pulls. The data was pulled Sunday, so Homes Sold is a first count that will still rise as late sales post, and it is compared with last week's first count. Christmas fell inside the week, so counts are lower than in an ordinary week.
+All figures are drawn from Bright MLS data for residential sales across Maryland for the seven-day period of December 21 to 27, 2026. The mortgage rate is the Freddie Mac Primary Mortgage Market Survey 30-year fixed average released December 24, 2026. "Median Days to Contract" uses this report's own weekly Bright MLS pull (median cumulative days on market for closed sales). Homes Sold, New Listings, Pending Contracts and Price Reductions are each the sum of the 24 county pulls. The data was pulled Sunday, so Homes Sold is a first count that will still rise as late sales post, and it is compared with last week's first count. Christmas fell inside the week, so counts are lower than in an ordinary week. Pending Contracts counts homes marked Pending in Bright and leaves out homes marked Active Under Contract. Counting both by the date the contract was signed, 481 homes went under contract this week, against 834 the week before and 662 in the same week of 2025. This week's count will rise a little as late contracts are entered.
 
 ## What This Week's Numbers Mean for Maryland Buyers and Sellers
 
@@ -73,11 +73,11 @@ Pending contracts fell 43.1% to 190, new listings fell 45.9% to 559 and price re
 
 ### The Crowd Is Thin
 
-Only 190 contracts means few buyers were out. A seller who lists this week is in front of the smallest audience in 16 weeks, and a buyer who is out has the market nearly to themselves.
+In all of Maryland, 481 homes went under contract, against 834 the week before. That means few buyers were out. A seller who lists this week is in front of the smallest audience in 16 weeks, and a buyer who is out has the market nearly to themselves.
 
-### Cuts Still Lead Contracts
+### Cuts Still Lead Pending Homes
 
-There were 421 price reductions against 190 contracts, 2.22 for every contract, down from 2.76. Cuts fell faster than contracts, partly because sellers also stop repricing over the holidays.
+There were 421 price reductions against 190 homes marked pending, 2.22 for every pending home, down from 2.76. Counting every signed contract, 481, cuts and contracts were closer to even. Cuts fell faster than pending homes, partly because sellers also stop repricing over the holidays.
 
 ### The Rate Edged Up
 
@@ -89,18 +89,18 @@ The median sold price was $430,000, up 2.4% from last week's $420,000 (updated f
 
 ### Closings Are an Old Number
 
-539 closings had posted by Sunday midday, against a first count of 929 last week. Closings are deals signed a month or two ago, and Christmas Day fell inside the week, so read them next to the contracts. Homes that closed took a median 40 days to reach a contract, against 38.
+539 closings had posted by Sunday midday, against a first count of 929 last week. Closings are deals signed a month or two ago, and Christmas Day fell inside the week, so read them next to the pending homes. Homes that closed took a median 40 days to reach a contract, against 38.
 
 ## Is Maryland a Buyer's or Seller's Market Right Now?
 
-**Verdict: IT DEPENDS, and in most big counties it still leans toward buyers.** As of the week of December 21 to 27, 2026, Maryland is in a **holiday lull where buyers keep the edge.** The Friedman Market Momentum Index sits at 41 out of 100, down two points from the last published reading of 43. Every count fell with the holiday, so the number that decides it is price cuts per contract.
+**Verdict: IT DEPENDS, and in most big counties it still leans toward buyers.** As of the week of December 21 to 27, 2026, Maryland is in a **holiday lull where buyers keep the edge.** The Friedman Market Momentum Index sits at 41 out of 100, down two points from the last published reading of 43. Every count fell with the holiday, so the number that decides it is price cuts per pending home.
 
-- **Contracts fell.** Pending contracts fell 43.1% to 190, the fewest in 16 weeks.
+- **Pending homes fell.** Pending contracts fell 43.1% to 190, the fewest in 16 weeks.
 - **Sellers pulled back too.** New listings fell 45.9% to 559.
-- **Cuts still outnumber contracts.** 2.22 per contract, down from 2.76.
+- **Cuts still outnumber pending homes.** 2.22 per pending home, down from 2.76.
 - **The rate ticked up.** 7.21%, from 7.15%.
 
-If you are buying and have found a home, make the offer now and use the leverage inside it: price cuts outnumbered contracts statewide, so offer below the asking price where cuts are piling up, and ask for closing help or a repair credit. Where cuts and contracts are close, as in Carroll County, expect a counter. Do not count on a crash, though, because homes sold for 100.0% of the final list price. If you are selling and do not have to move, this week says wait: 190 contracts is the thinnest crowd in 16 weeks.
+If you are buying and have found a home, make the offer now and use the leverage inside it: price cuts outnumbered pending homes statewide, so offer below the asking price where cuts are piling up, and ask for closing help or a repair credit. Where cuts and pending homes are close, as in Carroll County, expect a counter. Do not count on a crash, though, because homes sold for 100.0% of the final list price. If you are selling and do not have to move, this week says wait: only 481 homes went under contract, against 834 the week before.
 
 ## Maryland Home Prices by County: Full Bright MLS Breakdown
 
@@ -199,47 +199,47 @@ Maryland's 11 largest counties by closings this week made up 86% of the state's 
 
 ### Montgomery County Real Estate Market
 
-77 closings at a $600,000 median and an average of 45 days on market. 52 new listings (0.68x closings), 42 price reductions and 15 new contracts. Cuts ran well ahead of contracts, so a buyer on a home that has already been reduced can ask for a credit, and a seller should price to the latest sold homes, not to spring hopes.
+77 closings at a $600,000 median and an average of 45 days on market. 52 new listings (0.68x closings), 42 price reductions and 15 homes newly pending. Cuts ran well ahead of pending homes, so a buyer on a home that has already been reduced can ask for a credit, and a seller should price to the latest sold homes, not to spring hopes.
 
 ### Baltimore County Real Estate Market
 
-74 closings at a $401,000 median and an average of 35 days on market. 59 new listings (0.80x closings), 38 price reductions and 36 new contracts. Cuts and contracts were nearly even, so fairly priced homes are still selling and a buyer should expect a counter rather than a quick yes.
+74 closings at a $401,000 median and an average of 35 days on market. 59 new listings (0.80x closings), 38 price reductions and 36 homes newly pending. Cuts and pending homes were nearly even, so fairly priced homes are still selling and a buyer should expect a counter rather than a quick yes.
 
 ### Prince George's County Real Estate Market
 
-73 closings at a $429,000 median and an average of 55 days on market. 73 new listings (1.00x closings), 51 price reductions and 26 new contracts. New listings kept pace with sales while cuts still led contracts, so buyers have time to compare and room to ask for closing help.
+73 closings at a $429,000 median and an average of 55 days on market. 73 new listings (1.00x closings), 51 price reductions and 26 homes newly pending. New listings kept pace with sales while cuts still led pending homes, so buyers have time to compare and room to ask for closing help.
 
 ### Anne Arundel County Real Estate Market
 
-66 closings at a $430,000 median and an average of 44 days on market. 38 new listings (0.58x closings), 27 price reductions and 20 new contracts. Few new homes came on, so a well priced home can still draw attention, and a buyer ready to offer should ask for a credit before a deep cut.
+66 closings at a $430,000 median and an average of 44 days on market. 38 new listings (0.58x closings), 27 price reductions and 20 homes newly pending. Few new homes came on, so a well priced home can still draw attention, and a buyer ready to offer should ask for a credit before a deep cut.
 
 ### Baltimore City Real Estate Market
 
-47 closings at a $211,894 median and an average of 76 days on market. 133 new listings (2.83x closings), 105 price reductions and 34 new contracts. The most cuts of any county and a median far below the state, so the right price sells and the rest keep sitting.
+47 closings at a $211,894 median and an average of 76 days on market. 133 new listings (2.83x closings), 105 price reductions and 34 homes newly pending. The most cuts of any county and a median far below the state, so the right price sells and the rest keep sitting.
 
 ### Frederick County Real Estate Market
 
-39 closings at a $507,500 median and an average of 50 days on market. 26 new listings (0.67x closings), 33 price reductions and 10 new contracts. Cuts ran about three times contracts, so buyers can push on price, especially on a home that has already come down.
+39 closings at a $507,500 median and an average of 50 days on market. 26 new listings (0.67x closings), 33 price reductions and 10 homes newly pending. Cuts ran about three times pending homes, so buyers can push on price, especially on a home that has already come down.
 
 ### Harford County Real Estate Market
 
-21 closings at a $465,000 median and an average of 36 days on market. 16 new listings (0.76x closings), 13 price reductions and 12 new contracts. Cuts and contracts were close, so sellers who priced right are holding firm and a buyer should lead with a request for closing help.
+21 closings at a $465,000 median and an average of 36 days on market. 16 new listings (0.76x closings), 13 price reductions and 12 homes newly pending. Cuts and pending homes were close, so sellers who priced right are holding firm and a buyer should lead with a request for closing help.
 
 ### Carroll County Real Estate Market
 
-19 closings at a $515,000 median and an average of 38 days on market. 9 new listings (0.47x closings), 6 price reductions and 6 new contracts. Cuts and contracts were even, the best balance among the big counties, so a fair price sells and a buyer will usually meet a seller partway.
+19 closings at a $515,000 median and an average of 38 days on market. 9 new listings (0.47x closings), 6 price reductions and 6 homes newly pending. Cuts and pending homes were even, the best balance among the big counties, so a fair price sells and a buyer will usually meet a seller partway.
 
 ### Howard County Real Estate Market
 
-19 closings at a $585,000 median and an average of 39 days on market. 18 new listings (0.95x closings), 11 price reductions and 8 new contracts. Few homes came on, so a good one can still draw several buyers even in a quiet week.
+19 closings at a $585,000 median and an average of 39 days on market. 18 new listings (0.95x closings), 11 price reductions and 8 homes newly pending. Few homes came on, so a good one can still draw several buyers even in a quiet week.
 
 ### Calvert County Real Estate Market
 
-14 closings at a $492,000 median and an average of 36 days on market. 6 new listings (0.43x closings), 9 price reductions and 2 new contracts. Cuts piled up faster than contracts, but only a handful of homes are involved, so read it as a direction, not a rule.
+14 closings at a $492,000 median and an average of 36 days on market. 6 new listings (0.43x closings), 9 price reductions and 2 homes newly pending. Cuts piled up faster than pending homes, but only a handful of homes are involved, so read it as a direction, not a rule.
 
 ### Cecil County Real Estate Market
 
-12 closings at a $317,000 median and an average of 48 days on market. 10 new listings (0.83x closings), 6 price reductions and 3 new contracts. Cuts outran contracts, so a buyer can ask for a lower price, though a small number of sales makes this a directional read.
+12 closings at a $317,000 median and an average of 48 days on market. 10 new listings (0.83x closings), 6 price reductions and 3 homes newly pending. Cuts outran pending homes, so a buyer can ask for a lower price, though a small number of sales makes this a directional read.
 
 ### Three-Week Trend: Median Sold Price and Average Days on Market
 
@@ -322,7 +322,7 @@ The line that matters most for sellers is sold-to-original-list. Homes sold for 
 | 30-Year Mortgage Rate | 7.21% | 7.21% | 7.23% | 7.15% | 7.21% |
 | Friedman Market Momentum Index | 43 | 43 | 44 | 43 | 41 |
 
-Earlier weeks are shown as first published, so last week's median and days here differ slightly from the updated numbers in the table above. Read the closed line with the calendar: it jumps in weeks that hold a month end and falls in holiday weeks. Contracts are the steadier line, and they fell to 190 this week, the lowest of the five weeks shown. The FMMI slipped to 41.
+Earlier weeks are shown as first published, so last week's median and days here differ slightly from the updated numbers in the table above. Read the closed line with the calendar: it jumps in weeks that hold a month end and falls in holiday weeks. Pending homes are the steadier line, and they fell to 190 this week, the lowest of the five weeks shown. The FMMI slipped to 41.
 
 ## The Friedman Market Momentum Index (FMMI)
 
@@ -332,30 +332,30 @@ Earlier weeks are shown as first published, so last week's median and days here 
 
 The Friedman Market Momentum Index is a 0 to 100 read on which direction Maryland's housing market is leaning, built from four components: demand, seller strength, market speed, and the rate environment. This week it reads **41 out of 100**, down two points from the last published reading of 43.
 
-- **Demand Score: 38.** Down from 43. Contracts fell 43.1% to 190, the fewest in the 16 weeks of this report, in a holiday week.
-- **Seller Strength Score: 54.** Up from 53. Cuts per contract eased to 2.22 and the median sold price rose 2.4% to $430,000, though a holiday week exaggerates both.
+- **Demand Score: 38.** Down from 43. Pending homes fell 43.1% to 190, the fewest in the 16 weeks of this report, in a holiday week.
+- **Seller Strength Score: 54.** Up from 53. Cuts per pending home eased to 2.22 and the median sold price rose 2.4% to $430,000, though a holiday week exaggerates both.
 - **Market Speed Score: 35.** Down from 36. Homes that closed took a median 40 days to reach a contract, two more than last week.
 - **Rate Environment Score: 38.** Down from 40. The 30-year fixed rose 6 basis points to 7.21%, after last week's dip to 7.15%.
 
 ## The Friedman Signal: Hushed
 
-Hushed means the market went quiet from both sides at once. Buyers and sellers both took the week off, and price cuts still outnumbered contracts. What to watch in January: if contracts come back toward 330 while cuts per contract stay near 2, buyers keep the edge. If contracts climb past 400 before new listings do, the edge moves back to sellers.
+Hushed means the market went quiet from both sides at once. Buyers and sellers both took the week off, and price cuts still outnumbered pending homes. What to watch in January: if pending homes come back toward 330 while cuts per pending home stay near 2, buyers keep the edge. If pending homes climb past 400 before new listings do, the edge moves back to sellers.
 
 ## Winners and Losers This Week
 
 **Winners:**
 
-- **Carroll County sellers.** 6 price cuts against 6 contracts, the fewest cuts per contract of any county with at least 10 sales.
-- **Baltimore County.** 36 new contracts, the most of any county in Maryland.
+- **Carroll County sellers.** 6 price cuts against 6 pending homes, the fewest cuts per pending home of any county with at least 10 sales.
+- **Baltimore County.** 36 new pending homes, the most of any county in Maryland.
 - **Sellers who priced right the first time.** Buyers paid a median 100.0% of the final list price, so a right first price keeps the full number.
 - **Anne Arundel County sellers.** 38 new listings against 66 sales, 0.58x, the third thinnest supply of the counties with at least 10 sales.
 
 **Losing momentum:**
 
-- **Washington County sellers.** 23 price cuts against 1 contract.
-- **Worcester County sellers.** 15 price cuts against 1 contract, with homes taking an average of 113 days to sell.
-- **Baltimore City sellers.** 133 new listings against 47 sales, 2.83x, the widest gap of any county with at least 10 sales, with 105 price cuts against 34 contracts.
-- **Frederick County sellers.** 33 price cuts against 10 contracts, 3.3 cuts for every contract.
+- **Washington County sellers.** 23 price cuts against 1 pending home.
+- **Worcester County sellers.** 15 price cuts against 1 pending home, with homes taking an average of 113 days to sell.
+- **Baltimore City sellers.** 133 new listings against 47 sales, 2.83x, the widest gap of any county with at least 10 sales, with 105 price cuts against 34 pending homes.
+- **Frederick County sellers.** 33 price cuts against 10 pending homes, 3.3 cuts for every pending home.
 
 ## Mortgage Rates in Maryland: What Buyers Need to Know
 
@@ -370,23 +370,23 @@ The Freddie Mac 30-year fixed rate averaged 7.21% for the week of December 24, 2
 
 ### If You Are Buying a Home in Maryland
 
-If you have found a home, make the offer now and use the leverage inside it. Cuts outnumbered contracts statewide, 421 to 190, so where sellers are cutting hardest, in Frederick, Montgomery, Baltimore City and Prince George's, offer below the asking price and ask for closing cost help or a repair credit. Where cuts and contracts were close, in Carroll, Harford and Baltimore County, expect a counter, so offer a little under and ask for help with closing costs. If you are only browsing, there is no rush this week, and do not count on a crash: homes sold for 100.0% of the final list price.
+If you have found a home, make the offer now and use the leverage inside it. Cuts outnumbered pending homes statewide, 421 to 190, so where sellers are cutting hardest, in Frederick, Montgomery, Baltimore City and Prince George's, offer below the asking price and ask for closing cost help or a repair credit. Where cuts and pending homes were close, in Carroll, Harford and Baltimore County, expect a counter, so offer a little under and ask for help with closing costs. If you are only browsing, there is no rush this week, and do not count on a crash: homes sold for 100.0% of the final list price.
 
 ### If You Are Selling a Home in Maryland
 
-If you do not have to move, wait. This week's 190 contracts are the thinnest crowd in 16 weeks, and homes sold for 97.6% of the first price. If you must list now, price to the latest sold homes: in Frederick, 33 price cuts against 10 contracts is what a high first price buys. Keep the home easy to show, because the few buyers out are serious.
+If you do not have to move, wait. Only 481 homes went under contract this week, against 834 the week before, and homes sold for 97.6% of the first price. If you must list now, price to the latest sold homes: in Frederick, 33 price cuts against 10 pending homes is what a high first price buys. Keep the home easy to show, because the few buyers out are serious.
 
 ### If You Are Investing in Maryland Real Estate
 
-Wait for the cut. Washington had 23 price cuts against 1 contract, Frederick had 33 against 10 and Montgomery 42 against 15, though holiday week samples are small. Offer on homes already cut once, below the last price, and run the numbers at today's 7.21%, not at a rate you hope to refinance into.
+Wait for the cut. Washington had 23 price cuts against 1 pending home, Frederick had 33 against 10 and Montgomery 42 against 15, though holiday week samples are small. Offer on homes already cut once, below the last price, and run the numbers at today's 7.21%, not at a rate you hope to refinance into.
 
 ## Deep Dive: When Both Sides Go Quiet, Read the Ratio
 
-Every count fell by 40% or more this week: contracts 43.1%, new listings 45.9%, price cuts 54.3%. All three are the lowest in the 16 weeks of this report, below the Thanksgiving week's 280 contracts, 924 new listings and 911 cuts. The holiday did that, and a week like this proves nothing about the direction of the market on its own.
+Every count fell by 40% or more this week: pending homes 43.1%, new listings 45.9%, price cuts 54.3%. All three are the lowest in the 16 weeks of this report, below the Thanksgiving week's 280 pending homes, 924 new listings and 911 cuts. The holiday did that, and a week like this proves nothing about the direction of the market on its own.
 
-What survives a holiday is the ratio. Price cuts per contract was 2.22, down from 2.76 and from 3.91 in the week of November 30. Part of that drop is sellers not touching their listings over Christmas, so treat 2.22 as a lull reading, not a trend.
+What survives a holiday is the ratio. Price cuts per pending home was 2.22, down from 2.76 and from 3.91 in the week of November 30. Part of that drop is sellers not touching their listings over Christmas, so treat 2.22 as a lull reading, not a trend.
 
-The county numbers carry the real message. Carroll County had 6 cuts and 6 contracts. Washington County had 23 cuts and 1 contract. A county where cuts match contracts has sellers who priced right and buyers who will meet them partway. A county where cuts run several times contracts has sellers who did not, and that is where an offer below the asking price has room. For a buyer who has found a home, find which kind of county it is in before choosing the number.
+The county numbers carry the real message. Carroll County had 6 cuts and 6 pending homes. Washington County had 23 cuts and 1 pending home. A county where cuts match pending homes has sellers who priced right and buyers who will meet them partway. A county where cuts run several times pending homes has sellers who did not, and that is where an offer below the asking price has room. For a buyer who has found a home, find which kind of county it is in before choosing the number.
 
 ## Bonus From My Kitchen: Warm Maryland Crab Dip
 
@@ -417,11 +417,11 @@ New Year's Eve is a party week, and a bubbling crab dip is the one that disappea
 
 ### Is it a good time to buy a house in Maryland right now?
 
-For a prepared buyer who has found the right home, yes, and you still have leverage: price cuts outnumbered contracts statewide, 421 to 190, so make the offer and ask for a lower price or closing help. Where cuts and contracts are close, as in Carroll, Harford and Baltimore County, expect a counter. If you are only browsing, there is no rush this week. Contracts fell 43.1% to 190, price reductions were 421, and the median sold price was $430,000.
+For a prepared buyer who has found the right home, yes, and you still have leverage: price cuts outnumbered pending homes statewide, 421 to 190, so make the offer and ask for a lower price or closing help. Where cuts and pending homes are close, as in Carroll, Harford and Baltimore County, expect a counter. If you are only browsing, there is no rush this week. Pending homes fell 43.1% to 190, price reductions were 421, and the median sold price was $430,000.
 
 ### Is Maryland a buyer's or seller's market?
 
-Maryland is currently a holiday lull where buyers keep the edge. The Friedman Market Momentum Index reads 41 out of 100, down two points. New listings were 559, pending contracts were 190, and price reductions were 421, or 2.22 for every contract.
+Maryland is currently a holiday lull where buyers keep the edge. The Friedman Market Momentum Index reads 41 out of 100, down two points. New listings were 559, pending contracts were 190, and price reductions were 421, or 2.22 for every pending home.
 
 ### What is the median home price in Maryland?
 
@@ -453,7 +453,7 @@ The median time from listing to signed contract for homes that closed during the
 
 ### How many homes sold in Maryland this week?
 
-There were 539 closed residential sales across Maryland for the week of December 21 to 27, 2026, on a Sunday first count that will still rise as late entries post. Last week's first count was 929. There were also 559 new listings and 190 homes that went under contract.
+There were 539 closed residential sales across Maryland for the week of December 21 to 27, 2026, on a Sunday first count that will still rise as late entries post. Last week's first count was 929. There were also 559 new listings and 190 homes marked pending. Counting homes marked active under contract too, 481 went under contract.
 
 ### Where can I find a weekly Maryland real estate market report?
 
@@ -461,15 +461,15 @@ The Friedman Report publishes a new Maryland housing market update every week, c
 
 ### Should I wait until January to buy a house in Maryland?
 
-If you have found a home, do not hold your offer: price cuts outnumbered contracts statewide, so make the offer now and ask for a lower price or closing help inside it. If you are only browsing, there is no rush, but do not count on a crash, because homes sold for a median 100.0% of the final list price. If you are selling and do not have to move, waiting until January costs little, with only 190 contracts signed this week.
+If you have found a home, do not hold your offer: price cuts outnumbered pending homes statewide, so make the offer now and ask for a lower price or closing help inside it. If you are only browsing, there is no rush, but do not count on a crash, because homes sold for a median 100.0% of the final list price. If you are selling and do not have to move, waiting until January costs little, with only 481 homes going under contract this week, against 834 the week before.
 
 ### Is the housing market slowing down before the holidays?
 
-Yes, on both sides, and sharply. In the week of December 21 to 27, 2026, pending contracts fell 43.1% to 190 and new listings fell 45.9% to 559. Price reductions fell 54.3% to 421 but still outnumbered contracts.
+Yes, on both sides, and sharply. In the week of December 21 to 27, 2026, pending contracts fell 43.1% to 190 and new listings fell 45.9% to 559. Price reductions fell 54.3% to 421 but still outnumbered pending homes.
 
 ### How many price reductions are there in Maryland?
 
-Maryland saw 421 price reductions in the week of December 21 to 27, 2026, down 54.3% from 921 the week before. That is 2.22 price cuts for every contract that went pending, against 2.76 last week.
+Maryland saw 421 price reductions in the week of December 21 to 27, 2026, down 54.3% from 921 the week before. That is 2.22 price cuts for every home that went pending, against 2.76 last week.
 
 ## About This Report
 
