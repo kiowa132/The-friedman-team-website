@@ -23,11 +23,11 @@ The next morning Kyle called. "They accepted," he said. "$505,000, and you keep 
 
 Leah laughed so loud the dog barked. They had been one phone call away from paying $5,000 more. Now they had a signed contract at $25,000 under the original list price, and the credit was still theirs.
 
-> Price cuts fell 54% and contracts fell 43%, the quietest week of the year. Cuts still beat contracts more than two to one, so a buyer with a home in mind still has room to ask.
+> Price cuts fell 54% and contracts fell 43%, the quietest week in the 16 we have tracked. Cuts still beat contracts more than two to one, so a buyer with a home in mind still has room to ask.
 
 ## Quick Answer: What the Maryland Housing Market Did This Week
 
-For the week of December 21 to 27, 2026, Maryland went quiet on both sides and buyers kept the edge. Pending contracts were 190, down 43.1% from 334. New listings were 559, down 45.9% from 1,034. Price reductions were 421, down 54.3% from 921, or 2.22 for every contract that went pending, against 2.76 last week. The median sold price was $430,000, up 2.4% from $420,000 on a like-for-like re-pull, and homes sold for a median 100.0% of their final list price and 97.6% of their original price. Closed sales were 539 on a Sunday first count, against last week's first count of 929. The median time from listing to signed contract for homes that closed was 40 days, against 38 last week. The Freddie Mac 30-year fixed mortgage rate rose to 7.21% from 7.15%. The Friedman Market Momentum Index reads 41 out of 100, down two points.
+For the week of December 21 to 27, 2026, Maryland went quiet on both sides and buyers kept the edge. Pending contracts were 190, down 43.1% from 334. New listings were 559, down 45.9% from 1,034. Price reductions were 421, down 54.3% from 921, or 2.22 for every contract that went pending, against 2.76 last week. The median sold price was $430,000, up 2.4% from $420,000, and homes sold for a median 100.0% of their final list price and 97.6% of their original price. Closed sales were 539 on a Sunday first count, against last week's first count of 929. The median time from listing to signed contract for homes that closed was 40 days, against 38 last week. The Freddie Mac 30-year fixed mortgage rate rose to 7.21% from 7.15%. The Friedman Market Momentum Index reads 41 out of 100, down two points.
 
 ## Maryland Housing Market Snapshot: Week of December 21 to 27, 2026
 
@@ -63,17 +63,17 @@ For the week of December 21 to 27, 2026, Maryland went quiet on both sides and b
 </div>
 </div>
 
-All figures are drawn from Bright MLS data for residential sales across Maryland for the seven-day period of December 21 to 27, 2026. The mortgage rate is the Freddie Mac Primary Mortgage Market Survey 30-year fixed average released December 24, 2026. "Median Days to Contract" uses this report's own weekly Bright MLS pull (median cumulative days on market for closed sales). Homes Sold, New Listings, Pending Contracts and Price Reductions are each the sum of the 24 county pulls. The data was pulled Sunday, so Homes Sold is a first count that will still rise as late sales post, and it is compared with last week's first count. Christmas week is the quietest of the year, so counts are lower than any ordinary week.
+All figures are drawn from Bright MLS data for residential sales across Maryland for the seven-day period of December 21 to 27, 2026. The mortgage rate is the Freddie Mac Primary Mortgage Market Survey 30-year fixed average released December 24, 2026. "Median Days to Contract" uses this report's own weekly Bright MLS pull (median cumulative days on market for closed sales). Homes Sold, New Listings, Pending Contracts and Price Reductions are each the sum of the 24 county pulls. The data was pulled Sunday, so Homes Sold is a first count that will still rise as late sales post, and it is compared with last week's first count. Christmas fell inside the week, so counts are lower than in an ordinary week.
 
 ## What This Week's Numbers Mean for Maryland Buyers and Sellers
 
 ### Everything Fell by More Than 40%
 
-Pending contracts fell 43.1% to 190, new listings fell 45.9% to 559 and price reductions fell 54.3% to 421. All three are the lowest in the 16 weeks of this report, below the Thanksgiving week lows. This is the quietest week of the year, not a verdict on the market.
+Pending contracts fell 43.1% to 190, new listings fell 45.9% to 559 and price reductions fell 54.3% to 421. All three are the lowest in the 16 weeks of this report, below the Thanksgiving week lows. This is a Christmas week, not a verdict on the market.
 
 ### The Crowd Is Thin
 
-Only 190 contracts means few buyers were out. A seller who lists this week is in front of the smallest audience of the year, and a buyer who is out has the market nearly to themselves.
+Only 190 contracts means few buyers were out. A seller who lists this week is in front of the smallest audience in 16 weeks, and a buyer who is out has the market nearly to themselves.
 
 ### Cuts Still Lead Contracts
 
@@ -81,11 +81,11 @@ There were 421 price reductions against 190 contracts, 2.22 for every contract, 
 
 ### The Rate Edged Up
 
-Freddie Mac put the 30-year fixed at 7.21%, up from 7.15%. On a $400,000 loan that is about $16 more a month than a week ago, and about $147 more than the 6.66% low in late August.
+Freddie Mac put the 30-year fixed at 7.21%, up from 7.15%. On a $400,000 loan that is about $16 more a month than a week ago, and about $147 more than at 6.66% in late August.
 
 ### The Median Held
 
-The median sold price was $430,000, up 2.4% from last week's $420,000 on a like-for-like re-pull, and homes sold for a median 97.6% of the original list price against 97.0%. A single week's median moves with the mix of homes that close.
+The median sold price was $430,000, up 2.4% from last week's $420,000 (updated for sales that posted late), and homes sold for a median 97.6% of the original list price against 97.0%. A single week's median moves with the mix of homes that close.
 
 ### Closings Are an Old Number
 
@@ -100,7 +100,7 @@ The median sold price was $430,000, up 2.4% from last week's $420,000 on a like-
 - **Cuts still outnumber contracts.** 2.22 per contract, down from 2.76.
 - **The rate ticked up.** 7.21%, from 7.15%.
 
-If you are buying and have found a home, make the offer now and use the leverage inside it: price cuts outnumbered contracts statewide, so offer below the asking price where cuts are piling up, and ask for closing help or a repair credit. Where cuts and contracts are close, as in Carroll County, expect a counter. Do not count on a crash, though, because homes sold for 100.0% of the final list price. If you are selling and do not have to move, this week says wait: 190 contracts is the thinnest crowd of the year.
+If you are buying and have found a home, make the offer now and use the leverage inside it: price cuts outnumbered contracts statewide, so offer below the asking price where cuts are piling up, and ask for closing help or a repair credit. Where cuts and contracts are close, as in Carroll County, expect a counter. Do not count on a crash, though, because homes sold for 100.0% of the final list price. If you are selling and do not have to move, this week says wait: 190 contracts is the thinnest crowd in 16 weeks.
 
 ## Maryland Home Prices by County: Full Bright MLS Breakdown
 
@@ -307,7 +307,7 @@ The highest and lowest come from this week's Bright MLS new-listing pull and are
 | Sold-to-Original-List (median) | 97.0% | 97.6% | +0.6 point |
 | 30-Year Mortgage Rate | 7.15% | 7.21% | +6 basis points |
 
-The line that matters most for sellers is sold-to-original-list. Homes sold for 100.0% of their final asking price but 97.6% of their first one, a little better than last week's 97.0% on a like-for-like re-pull, so a seller's discount still happens through price cuts, before any offer arrives. For a buyer that means the first price is a starting point. Closed sales are both weeks' first counts.
+The line that matters most for sellers is sold-to-original-list. Homes sold for 100.0% of their final asking price but 97.6% of their first one, a little better than last week's 97.0%, so a seller's discount still happens through price cuts, before any offer arrives. For a buyer that means the first price is a starting point. Closed sales are both weeks' first counts.
 
 ## Five-Week Maryland Housing Trend
 
@@ -322,7 +322,7 @@ The line that matters most for sellers is sold-to-original-list. Homes sold for 
 | 30-Year Mortgage Rate | 7.21% | 7.21% | 7.23% | 7.15% | 7.21% |
 | Friedman Market Momentum Index | 43 | 43 | 44 | 43 | 41 |
 
-Read the closed line with the calendar: it jumps in weeks that hold a month end and falls in holiday weeks. Contracts are the steadier line, and they fell to 190 this week, the lowest of the five weeks shown. The FMMI slipped to 41.
+Earlier weeks are shown as first published, so last week's median and days here differ slightly from the updated numbers in the table above. Read the closed line with the calendar: it jumps in weeks that hold a month end and falls in holiday weeks. Contracts are the steadier line, and they fell to 190 this week, the lowest of the five weeks shown. The FMMI slipped to 41.
 
 ## The Friedman Market Momentum Index (FMMI)
 
@@ -334,7 +334,7 @@ The Friedman Market Momentum Index is a 0 to 100 read on which direction Marylan
 
 - **Demand Score: 38.** Down from 43. Contracts fell 43.1% to 190, the fewest in the 16 weeks of this report, in a holiday week.
 - **Seller Strength Score: 54.** Up from 53. Cuts per contract eased to 2.22 and the median sold price rose 2.4% to $430,000, though a holiday week exaggerates both.
-- **Market Speed Score: 35.** Down from 36. Homes that closed took a median 40 days to reach a contract, two more than last week's re-pull.
+- **Market Speed Score: 35.** Down from 36. Homes that closed took a median 40 days to reach a contract, two more than last week.
 - **Rate Environment Score: 38.** Down from 40. The 30-year fixed rose 6 basis points to 7.21%, after last week's dip to 7.15%.
 
 ## The Friedman Signal: Hushed
@@ -354,14 +354,14 @@ Hushed means the market went quiet from both sides at once. Buyers and sellers b
 
 - **Washington County sellers.** 23 price cuts against 1 contract.
 - **Worcester County sellers.** 15 price cuts against 1 contract, with homes taking an average of 113 days to sell.
-- **Baltimore City sellers.** 133 new listings against 47 sales, 2.83x, the widest gap of any county, with 105 price cuts against 34 contracts.
+- **Baltimore City sellers.** 133 new listings against 47 sales, 2.83x, the widest gap of any county with at least 10 sales, with 105 price cuts against 34 contracts.
 - **Frederick County sellers.** 33 price cuts against 10 contracts, 3.3 cuts for every contract.
 
 ## Mortgage Rates in Maryland: What Buyers Need to Know
 
 The Freddie Mac 30-year fixed rate averaged 7.21% for the week of December 24, 2026, up from 7.15% the prior week.
 
-- **A small step back.** The rate rose 6 basis points, giving back most of last week's dip, and is still above the 6.66% low from late August.
+- **A small step back.** The rate rose 6 basis points, giving back most of last week's dip, and is still above the 6.66% of late August.
 - **Payment math on a typical purchase.** On a $400,000 loan, 7.21% costs about $16 more per month than 7.15%, and about $147 more per month than 6.66% in late August.
 - **Credits can beat price cuts.** With 421 price reductions this week, many Maryland sellers will contribute toward closing costs or a rate buydown, and a credit often costs a seller less than an equal price cut.
 - **Maryland-specific programs still apply.** First-time buyers should check Maryland Mortgage Program options and county-level down payment assistance, which can meaningfully change the effective cost of financing regardless of where the headline rate sits.
@@ -374,7 +374,7 @@ If you have found a home, make the offer now and use the leverage inside it. Cut
 
 ### If You Are Selling a Home in Maryland
 
-If you do not have to move, wait. This week's 190 contracts are the thinnest crowd of the year, and homes sold for 97.6% of the first price. If you must list now, price to the latest sold homes: in Frederick, 33 price cuts against 10 contracts is what a high first price buys. Keep the home easy to show, because the few buyers out are serious.
+If you do not have to move, wait. This week's 190 contracts are the thinnest crowd in 16 weeks, and homes sold for 97.6% of the first price. If you must list now, price to the latest sold homes: in Frederick, 33 price cuts against 10 contracts is what a high first price buys. Keep the home easy to show, because the few buyers out are serious.
 
 ### If You Are Investing in Maryland Real Estate
 
@@ -425,7 +425,7 @@ Maryland is currently a holiday lull where buyers keep the edge. The Friedman Ma
 
 ### What is the median home price in Maryland?
 
-The median sold price in Maryland for the week of December 21 to 27, 2026 was $430,000, up 2.4% from $420,000 the previous week on a like-for-like re-pull. Among counties with at least 10 sales, medians ranged from $211,894 in Baltimore City to $600,000 in Montgomery County.
+The median sold price in Maryland for the week of December 21 to 27, 2026 was $430,000, up 2.4% from $420,000 the previous week. Among counties with at least 10 sales, medians ranged from $211,894 in Baltimore City to $600,000 in Montgomery County.
 
 ### What is the current mortgage rate in Maryland?
 
@@ -445,7 +445,7 @@ Baltimore City led the state with 133 new listings this week, followed by Prince
 
 ### Are home prices rising or falling in Maryland?
 
-The statewide median sold price rose 2.4% week over week to $430,000, on a like-for-like re-pull of last week. Closed homes sold for a median 97.6% of their original list price, up from 97.0%, and 100.0% of final list price.
+The statewide median sold price rose 2.4% week over week to $430,000. Closed homes sold for a median 97.6% of their original list price, up from 97.0%, and 100.0% of final list price.
 
 ### How long does it take to sell a house in Maryland right now?
 
