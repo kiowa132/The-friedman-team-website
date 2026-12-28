@@ -632,5 +632,38 @@
         "note": ""
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "score": 41,
+    "label": "Holiday Lull, Buyers Keep the Edge",
+    "signal": "Hushed",
+    "sourceSlug": "maryland-real-estate-market-report-week-of-december-21-27-2026",
+    "subScores": [
+      {
+        "name": "Demand",
+        "score": 38,
+        "previousScore": 43,
+        "note": ""
+      },
+      {
+        "name": "Seller Strength",
+        "score": 54,
+        "previousScore": 53,
+        "note": ""
+      },
+      {
+        "name": "Market Speed",
+        "score": 35,
+        "previousScore": 36,
+        "note": ""
+      },
+      {
+        "name": "Rate Environment",
+        "score": 38,
+        "previousScore": 40,
+        "note": ""
+      }
+    ]
   }
 ]
