@@ -44,6 +44,8 @@ export interface GuideArticle {
   updated: string; // e.g. "October 2026"
   datePublished: string; // ISO, e.g. "2026-09-21"
   dateModified: string; // ISO
+  // The broker's own line, shown beside Kyle's number when set. Maryland team advertising must carry it (Business Occupations 17-547(b)(3)).
+  officePhone?: string;
 }
 
 export interface HandbookGuide {

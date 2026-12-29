@@ -196,7 +196,7 @@ export const GuideArticleText: React.FC<{ guide: HandbookGuide }> = ({ guide }) 
         <div className="mt-10 p-6 bg-[#FAF8F5] rounded-sm">
           <p className="font-serif text-xl font-bold text-[#0D2226]">Want the numbers for your exact situation?</p>
           <p className="mt-2 text-base">
-            Call or text Kyle Friedman at <a href="tel:4437893101" className="underline">443-789-3101</a>, or{' '}
+            Call or text Kyle Friedman at <a href="tel:4437893101" className="underline">443-789-3101</a>{a.officePhone ? ` (eXp Realty office: ${a.officePhone})` : ''}, or{' '}
             <Link to="/contact" className="underline hover:text-[#0F5C63]">send a message</Link>. See what you could walk away with on the{' '}
             <Link to="/calculators/net-proceeds" className="underline hover:text-[#0F5C63]">net proceeds calculator</Link>.
           </p>

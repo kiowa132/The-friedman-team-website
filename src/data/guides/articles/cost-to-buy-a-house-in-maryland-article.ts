@@ -43,7 +43,7 @@ export const costToBuyAHouseInMarylandArticle: GuideArticle = {
           ["Frederick", "$7.00", "None"],
         ],
       },
-      note: "Baltimore County does not charge its transfer tax on the first $22,000 of a residential sale. Sources: the four county governments and the Department of Legislative Services. Checked December 2026.",
+      note: "Baltimore County does not charge its transfer tax on the first $22,000 when the buyer will live in the home. Sources: the four county governments and the Department of Legislative Services. Checked December 2026.",
     },
     {
       heading: "The taxes on a typical home",
@@ -228,4 +228,5 @@ export const costToBuyAHouseInMarylandArticle: GuideArticle = {
   updated: "January 2027",
   datePublished: "2027-01-06",
   dateModified: "2027-01-06",
+  officePhone: "888-860-7369",
 };
