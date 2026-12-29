@@ -8,7 +8,7 @@ carouselImages:
   - /images/uploads/buyer-costs-signing-contract.webp
   - /images/uploads/buyer-costs-couple-house-dusk.webp
 ---
-**Quick answer:** most Maryland buyers need between 5% and 10% of the purchase price in total cash - covering the earnest money deposit, inspections, appraisal, down payment, and closing costs - though the exact number depends on your loan program, purchase price, and county. On a $450,000 home, that typically lands between $25,000 and $45,000 all-in, not counting moving costs.
+**Quick answer:** most Maryland buyers need between 5% and 10% of the purchase price in total cash - covering the earnest money deposit, inspections, appraisal, down payment, and closing costs - though the exact number depends on your loan program, purchase price, and county. On a $450,000 home, that typically lands between $22,500 and $45,000 all-in, not counting moving costs.
 
 <img src="/images/uploads/buyer-costs-emd-inspection-appraisal-closing.webp" alt="Four stages of cash outlay when buying a home: earnest money deposit, inspection, appraisal, and closing" style="width:100%;max-width:600px;height:auto;margin:20px auto;display:block;" />
 
@@ -34,7 +34,7 @@ This isn't an extra fee - if you close, it's credited directly toward your down 
 
 **How much does a home inspection cost in Maryland?**
 
-A standard Structural and Mechanical inspection - covering the foundation, roof, HVAC, plumbing, and electrical systems - typically runs $300 to $600 in Maryland, depending on the size and age of the home.
+A standard Structural and Mechanical inspection - covering the foundation, roof, HVAC, plumbing, and electrical systems - typically runs $300 to $500 in Maryland, depending on the size and age of the home.
 
 **What inspections can you get in Maryland?**
 
@@ -59,7 +59,7 @@ Budget for the real possibility of paying for inspections more than once. In a c
 
 **How much does a home appraisal cost in Maryland?**
 
-A standard single-family home appraisal in Maryland typically costs $400 to $700, with larger or more complex properties running higher.
+A standard single-family home appraisal in Maryland typically costs $450 to $700, with larger or more complex properties running higher.
 
 Like the inspection fee, this is non-refundable. Your lender orders the appraisal to confirm the home is worth what you're paying, usually collecting the fee at the time of application. If the appraisal comes in low and the deal falls apart, or either side walks away for another reason, that money is gone regardless of outcome.
 
@@ -80,7 +80,7 @@ Your exact number depends on your loan program, credit profile, and lender - tha
 
 **How much are closing costs in Maryland?**
 
-Maryland buyers typically pay between 2% and 6% of the purchase price in closing costs, though most transactions land closer to 4% as a realistic middle. On a $450,000 home, that's roughly $9,000 to $27,000, with $18,000 as a reasonable expectation.
+Maryland buyers typically pay between 2% and 5% of the purchase price in closing costs, though most transactions land closer to 4% as a realistic middle. On a $450,000 home, that's roughly $9,000 to $22,500, with $18,000 as a reasonable expectation.
 
 A major reason Maryland's closing costs run higher than many states: buyers pay both a state transfer tax and county-level transfer and recordation taxes, and the rates change meaningfully depending on which county you're buying in.
 
@@ -116,7 +116,7 @@ Timing your purchase matters too - **[The Full Year, Broken Down: When Home Pric
 
 **How much money do I need saved to buy a house in Maryland?**
 
-Most buyers need between 5% and 10% of the purchase price in total cash to cover the earnest money deposit, inspections, appraisal, down payment, and closing costs combined. On a $450,000 home, that's typically $25,000 to $45,000, not including moving costs.
+Most buyers need between 5% and 10% of the purchase price in total cash to cover the earnest money deposit, inspections, appraisal, down payment, and closing costs combined. On a $450,000 home, that's typically $22,500 to $45,000, not including moving costs.
 
 **Is earnest money the same as a down payment?**
 
