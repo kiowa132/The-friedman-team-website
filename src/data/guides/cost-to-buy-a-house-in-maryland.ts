@@ -12,7 +12,7 @@ export const costToBuyAHouseInMarylandGuide: HandbookGuide = {
   description: "The real costs of buying a home in Carroll, Baltimore, Howard and Frederick counties: state and county taxes, down payment rules, and how much a seller may give you toward your costs.",
   category: "For Buyers",
   estimatedReadMinutes: 10,
-  lastUpdated: "January 2027",
+  lastUpdated: "December 2026",
   pageCount: 12,
   coverImage: "/images/guides/cost-to-buy-a-house-in-maryland/page-01-cover.jpg",
   pdfUrl: "/guides/friedman-team-cost-to-buy-a-house-in-maryland-guide.pdf",

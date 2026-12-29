@@ -225,8 +225,8 @@ export const costToBuyAHouseInMarylandArticle: GuideArticle = {
     },
   ],
   sources: "Maryland Code, Tax-Property 12-103 and 13-203, Real Property 14-104; Carroll, Baltimore, Howard and Frederick county governments; State Department of Assessments and Taxation; Department of Legislative Services; Maryland Insurance Administration; HUD; VA; USDA; Fannie Mae; Freddie Mac; CFPB. Pages checked December 2026.",
-  updated: "January 2027",
-  datePublished: "2027-01-06",
-  dateModified: "2027-01-06",
+  updated: "December 2026",
+  datePublished: "2026-12-29",
+  dateModified: "2026-12-29",
   officePhone: "888-860-7369",
 };
