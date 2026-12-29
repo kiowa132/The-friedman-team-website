@@ -88,7 +88,7 @@ A major reason Maryland's closing costs run higher than many states: buyers pay 
 
 <img src="/images/uploads/charts/buyer-costs/county-tax-comparison.svg" alt="Bar chart comparing combined transfer and recordation tax rates across Carroll, Frederick, Howard, and Baltimore County, Maryland" style="width:100%;height:auto;margin:20px 0;" />
 
-That's a real, comparison-shifting difference. Choosing between similarly priced homes in Baltimore County versus Carroll County can mean a full percentage point of difference in transfer and recordation taxes alone.
+That's a real, comparison-shifting difference. Choosing between similarly priced homes in Baltimore County versus Carroll County can mean about 0.7 of a percentage point of difference in transfer and recordation taxes alone.
 
 **First time buyer break:** If you have never owned a Maryland home that was your main home, and you will live in this one, the state transfer tax drops from 0.5% to 0.25%, and the seller pays all of it. Every buyer on the deed has to qualify, except a cosigner on the loan who won't live there.
 
@@ -128,7 +128,7 @@ No. Both inspection fees and appraisal fees are paid for services already render
 
 **Which Maryland county has the lowest closing costs?**
 
-Among Carroll, Baltimore, Howard, and Frederick Counties, Carroll County has the lowest combined transfer and recordation tax burden at roughly 1.5%, compared to roughly 2.5% in Baltimore County.
+Among Carroll, Baltimore, Howard, and Frederick Counties, Carroll County has the lowest combined transfer and recordation tax burden at roughly 1.8%, compared to roughly 2.5% in Baltimore County.
 
 **Are Maryland closing costs paid by the buyer or the seller?**
 
