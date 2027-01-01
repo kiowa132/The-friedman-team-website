@@ -18,6 +18,14 @@ export interface VideoEntry {
 // Add the newest at the top; sourceSlug '' means no "read the article" link.
 const STANDALONE_SHORTS: VideoEntry[] = [
   {
+    title: 'Why Should We Buy From You? Trust Me | Maryland Realtor',
+    description: "Why should you buy from me? Trust me. Buying a home in Carroll County, Maryland in 2027? Call or text Kyle Friedman at 443-789-3101 and let's talk about it.",
+    youtubeId: '-eyZmrgDYEQ',
+    isShort: true,
+    publishDate: '2027-01-01',
+    sourceSlug: '',
+  },
+  {
     title: 'You Wanted a House Wrapped Up by Christmas | Maryland Realtor',
     description: "You said you wanted a house wrapped up by Christmas. Say less. Merry Christmas from The Friedman Team. If a new home in Carroll County, Maryland is on your 2027 list, call or text Kyle Friedman at 443-789-3101.",
     youtubeId: 'n0yKSgEpCHw',
