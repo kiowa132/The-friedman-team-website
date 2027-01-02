@@ -25,6 +25,18 @@ export interface PastTransaction {
 
 export const PAST_TRANSACTIONS: PastTransaction[] = [
   {
+    address: '7721 Wilson Ave',
+    city: 'Parkville, MD 21234',
+    county: 'Baltimore County',
+    priceDisplay: '$299,000',
+    soldDate: 'December 2026',
+    role: 'Listing Agent',
+    image: '/images/listings/listing-2/hero.jpg',
+    beds: 3,
+    baths: 2,
+    sqft: 1655,
+  },
+  {
     address: '261 Magothy Bridge Rd',
     city: 'Pasadena, MD 21122',
     county: 'Anne Arundel County',

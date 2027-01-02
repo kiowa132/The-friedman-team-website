@@ -86,8 +86,8 @@
   },
   {
     "slug": "listing-2",
-    "active": true,
-    "status": "Pending",
+    "active": false,
+    "status": "Sold",
     "streetAddress": "7721 Wilson Ave",
     "cityStateZip": "Parkville, MD 21234",
     "listPrice": "$299,900",

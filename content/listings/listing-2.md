@@ -1,7 +1,7 @@
 ---
-active: true
+active: false
 mlsId: ""
-status: "Pending"
+status: "Sold"
 streetAddress: "7721 Wilson Ave"
 cityStateZip: "Parkville, MD 21234"
 listPrice: "$299,900"
@@ -55,9 +55,7 @@ factGroupItems:
 
 ## Updated Character. Flexible Living.
 
-A classic Parkville Cape Cod with a flexible floor plan and a long list of recent updates: a kitchen renovated in August 2026, a new hot water heater in September 2026, and a lower level completed in October 2026 with new flooring, a recreation room, a full bathroom, a finished laundry area and walk-up access to the backyard. Now available in Taylor Heights.
-
-**Open house:** Saturday, October 17, 11 AM to 1 PM, and Sunday, October 18, 12 to 2 PM.
+A classic Parkville Cape Cod with a flexible floor plan and a long list of recent updates: a kitchen renovated in August 2026, a new hot water heater in September 2026, and a lower level completed in October 2026 with new flooring, a recreation room, a full bathroom, a finished laundry area and walk-up access to the backyard.
 
 The main level has hardwood floors, crown molding and ceiling fans, a renovated kitchen with white cabinets, black hardware, and a stainless steel dishwasher and gas range, a formal dining room, and a primary bedroom with a full bath on the same level. Interior doors have been painted and fitted with new hardware, the primary bedroom has a new closet door, and the living room and primary bedroom were recently painted.
 
@@ -75,4 +73,4 @@ The big systems have been updated too: a boiler from 2022, a basement door from 
 
 Outside, the large fenced backyard has a rear deck and room for play, pets, gardening and entertaining, with an existing fire pit area. The home is on public water and sewer with no HOA.
 
-Want to be first inside? Text, call or email Kyle below, or come to the open house.
+Thinking about selling a home like this one? Text, call or email Kyle below.
