@@ -47,9 +47,9 @@ export const ListingRouteSwitch: React.FC<Props> = (props) => {
 };
 
 // /listings/active -> redirect to whichever curated listing is flagged
-// active: true (falling back to the first one). This is the URL the For
+// active: true (falling back to the last one, the newest). This is the URL the For
 // Sale sign's QR code should encode, so it never needs reprinting.
 export const ActiveListingRedirect: React.FC = () => {
-  const active = SIGN_LISTINGS.find((l) => l.active) || SIGN_LISTINGS[0];
+  const active = SIGN_LISTINGS.find((l) => l.active) || SIGN_LISTINGS[SIGN_LISTINGS.length - 1];
   return <Navigate to={active ? `/listings/${active.slug}` : '/listings'} replace />;
 };
